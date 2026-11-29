@@ -1,49 +1,49 @@
 {
- "graded": 654,
- "pending": 438,
- "brier": 0.2132,
+ "graded": 658,
+ "pending": 434,
+ "brier": 0.2133,
  "calibration": [
   {
    "bin": "0-10%",
-   "n": 69,
-   "avgPred": 0.0719,
-   "actualFreq": 0.1014
+   "n": 70,
+   "avgPred": 0.0714,
+   "actualFreq": 0.1
   },
   {
    "bin": "10-20%",
-   "n": 413,
-   "avgPred": 0.1593,
-   "actualFreq": 0.2058
+   "n": 414,
+   "avgPred": 0.1592,
+   "actualFreq": 0.2053
   },
   {
    "bin": "20-30%",
-   "n": 847,
-   "avgPred": 0.2459,
-   "actualFreq": 0.255
+   "n": 852,
+   "avgPred": 0.2458,
+   "actualFreq": 0.2547
   },
   {
    "bin": "30-40%",
-   "n": 585,
-   "avgPred": 0.3507,
-   "actualFreq": 0.3521
+   "n": 592,
+   "avgPred": 0.3509,
+   "actualFreq": 0.3547
   },
   {
    "bin": "40-50%",
-   "n": 494,
+   "n": 498,
    "avgPred": 0.4461,
-   "actualFreq": 0.4838
+   "actualFreq": 0.4859
   },
   {
    "bin": "50-60%",
-   "n": 381,
-   "avgPred": 0.5536,
-   "actualFreq": 0.5066
+   "n": 384,
+   "avgPred": 0.5537,
+   "actualFreq": 0.5052
   },
   {
    "bin": "60-70%",
-   "n": 382,
-   "avgPred": 0.647,
-   "actualFreq": 0.6283
+   "n": 388,
+   "avgPred": 0.6467,
+   "actualFreq": 0.6237
   },
   {
    "bin": "70-80%",
@@ -53,9 +53,9 @@
   },
   {
    "bin": "80-90%",
-   "n": 126,
-   "avgPred": 0.8394,
-   "actualFreq": 0.746
+   "n": 127,
+   "avgPred": 0.8395,
+   "actualFreq": 0.748
   },
   {
    "bin": "90-100%",
@@ -67,59 +67,59 @@
  "groups": [
   {
    "group": "1X2",
-   "n": 1962,
-   "brier": 0.1986,
+   "n": 1974,
+   "brier": 0.1983,
    "bias": 0.0,
    "confidence": {
     "sicuro": {
-     "n": 328,
-     "pred": 0.6377,
-     "actual": 0.5854,
-     "gap": -0.0523
+     "n": 330,
+     "pred": 0.638,
+     "actual": 0.5848,
+     "gap": -0.0532
     },
     "incerto": {
-     "n": 1634,
+     "n": 1644,
      "pred": 0.2722,
-     "actual": 0.2827,
-     "gap": 0.0105
+     "actual": 0.2828,
+     "gap": 0.0107
     }
    },
    "calibration": [
     {
      "bin": "0-10%",
-     "n": 65,
-     "avgPred": 0.0715,
-     "actualFreq": 0.0923
+     "n": 66,
+     "avgPred": 0.071,
+     "actualFreq": 0.0909
     },
     {
      "bin": "10-20%",
-     "n": 315,
-     "avgPred": 0.1587,
-     "actualFreq": 0.181
+     "n": 316,
+     "avgPred": 0.1585,
+     "actualFreq": 0.1804
     },
     {
      "bin": "20-30%",
-     "n": 697,
+     "n": 702,
      "avgPred": 0.2438,
-     "actualFreq": 0.2425
+     "actualFreq": 0.2422
     },
     {
      "bin": "30-40%",
-     "n": 295,
-     "avgPred": 0.3473,
-     "actualFreq": 0.3525
+     "n": 296,
+     "avgPred": 0.3472,
+     "actualFreq": 0.3514
     },
     {
      "bin": "40-50%",
-     "n": 262,
-     "avgPred": 0.4497,
-     "actualFreq": 0.4809
+     "n": 264,
+     "avgPred": 0.4499,
+     "actualFreq": 0.4848
     },
     {
      "bin": "50-60%",
-     "n": 149,
-     "avgPred": 0.5469,
-     "actualFreq": 0.4966
+     "n": 150,
+     "avgPred": 0.5467,
+     "actualFreq": 0.4933
     },
     {
      "bin": "60-70%",
@@ -135,9 +135,9 @@
     },
     {
      "bin": "80-90%",
-     "n": 28,
-     "avgPred": 0.8414,
-     "actualFreq": 0.8571
+     "n": 29,
+     "avgPred": 0.8421,
+     "actualFreq": 0.8621
     },
     {
      "bin": "90-100%",
@@ -149,21 +149,21 @@
   },
   {
    "group": "Over/Under",
-   "n": 1308,
-   "brier": 0.2312,
+   "n": 1316,
+   "brier": 0.2314,
    "bias": 0.0,
    "confidence": {
     "sicuro": {
-     "n": 654,
-     "pred": 0.6751,
-     "actual": 0.6284,
-     "gap": -0.0466
+     "n": 658,
+     "pred": 0.6747,
+     "actual": 0.6277,
+     "gap": -0.047
     },
     "incerto": {
-     "n": 654,
-     "pred": 0.3249,
-     "actual": 0.3716,
-     "gap": 0.0466
+     "n": 658,
+     "pred": 0.3253,
+     "actual": 0.3723,
+     "gap": 0.047
     }
    },
    "calibration": [
@@ -187,27 +187,27 @@
     },
     {
      "bin": "30-40%",
-     "n": 241,
-     "avgPred": 0.3532,
-     "actualFreq": 0.3527
+     "n": 244,
+     "avgPred": 0.3535,
+     "actualFreq": 0.3566
     },
     {
      "bin": "40-50%",
-     "n": 174,
-     "avgPred": 0.4388,
-     "actualFreq": 0.5
+     "n": 175,
+     "avgPred": 0.4387,
+     "actualFreq": 0.4971
     },
     {
      "bin": "50-60%",
-     "n": 174,
-     "avgPred": 0.5612,
-     "actualFreq": 0.5
+     "n": 175,
+     "avgPred": 0.5613,
+     "actualFreq": 0.5029
     },
     {
      "bin": "60-70%",
-     "n": 241,
-     "avgPred": 0.6468,
-     "actualFreq": 0.6473
+     "n": 244,
+     "avgPred": 0.6465,
+     "actualFreq": 0.6434
     },
     {
      "bin": "70-80%",
@@ -231,21 +231,21 @@
   },
   {
    "group": "Goal/NoGoal",
-   "n": 240,
-   "brier": 0.2342,
+   "n": 248,
+   "brier": 0.2366,
    "bias": 0.0,
    "confidence": {
     "sicuro": {
-     "n": 120,
-     "pred": 0.6065,
-     "actual": 0.6,
-     "gap": -0.0065
+     "n": 124,
+     "pred": 0.607,
+     "actual": 0.5887,
+     "gap": -0.0182
     },
     "incerto": {
-     "n": 120,
-     "pred": 0.3935,
-     "actual": 0.4,
-     "gap": 0.0065
+     "n": 124,
+     "pred": 0.393,
+     "actual": 0.4113,
+     "gap": 0.0182
     }
    },
    "calibration": [
@@ -269,27 +269,27 @@
     },
     {
      "bin": "30-40%",
-     "n": 49,
-     "avgPred": 0.3595,
-     "actualFreq": 0.3469
+     "n": 52,
+     "avgPred": 0.3601,
+     "actualFreq": 0.3654
     },
     {
      "bin": "40-50%",
-     "n": 58,
-     "avgPred": 0.4518,
-     "actualFreq": 0.4483
+     "n": 59,
+     "avgPred": 0.4511,
+     "actualFreq": 0.4576
     },
     {
      "bin": "50-60%",
-     "n": 58,
-     "avgPred": 0.5482,
-     "actualFreq": 0.5517
+     "n": 59,
+     "avgPred": 0.5489,
+     "actualFreq": 0.5424
     },
     {
      "bin": "60-70%",
-     "n": 49,
-     "avgPred": 0.6405,
-     "actualFreq": 0.6531
+     "n": 52,
+     "avgPred": 0.6399,
+     "actualFreq": 0.6346
     },
     {
      "bin": "70-80%",
@@ -1377,65 +1377,65 @@
  },
  "byVersion": [
   {
-   "n": 24,
-   "nPrev": 168,
-   "brier": 0.2137,
+   "n": 28,
+   "nPrev": 196,
+   "brier": 0.2156,
    "confidence": {
     "sicuro": {
-     "n": 61,
-     "pred": 0.6014,
-     "actual": 0.6066,
-     "gap": 0.0052
+     "n": 71,
+     "pred": 0.6053,
+     "actual": 0.5775,
+     "gap": -0.0278
     },
     "incerto": {
-     "n": 107,
-     "pred": 0.3301,
-     "actual": 0.3271,
-     "gap": -0.003
+     "n": 125,
+     "pred": 0.3282,
+     "actual": 0.344,
+     "gap": 0.0158
     }
    },
    "calibration": [
     {
      "bin": "0-10%",
-     "n": 3,
-     "avgPred": 0.0601,
+     "n": 4,
+     "avgPred": 0.0542,
      "actualFreq": 0.0
     },
     {
      "bin": "10-20%",
-     "n": 8,
-     "avgPred": 0.1714,
-     "actualFreq": 0.125
+     "n": 9,
+     "avgPred": 0.1636,
+     "actualFreq": 0.1111
     },
     {
      "bin": "20-30%",
-     "n": 28,
-     "avgPred": 0.2293,
-     "actualFreq": 0.1786
+     "n": 33,
+     "avgPred": 0.2317,
+     "actualFreq": 0.1818
     },
     {
      "bin": "30-40%",
-     "n": 30,
-     "avgPred": 0.372,
-     "actualFreq": 0.3333
+     "n": 37,
+     "avgPred": 0.3711,
+     "actualFreq": 0.3784
     },
     {
      "bin": "40-50%",
-     "n": 38,
-     "avgPred": 0.4259,
-     "actualFreq": 0.5
+     "n": 42,
+     "avgPred": 0.4276,
+     "actualFreq": 0.5238
     },
     {
      "bin": "50-60%",
-     "n": 37,
-     "avgPred": 0.5742,
-     "actualFreq": 0.5676
+     "n": 40,
+     "avgPred": 0.5731,
+     "actualFreq": 0.55
     },
     {
      "bin": "60-70%",
-     "n": 21,
-     "avgPred": 0.6204,
-     "actualFreq": 0.619
+     "n": 27,
+     "avgPred": 0.6215,
+     "actualFreq": 0.5556
     },
     {
      "bin": "70-80%",
@@ -1445,8 +1445,8 @@
     },
     {
      "bin": "80-90%",
-     "n": 1,
-     "avgPred": 0.8993,
+     "n": 2,
+     "avgPred": 0.881,
      "actualFreq": 1.0
     },
     {
@@ -1457,7 +1457,7 @@
     }
    ],
    "dal": "2026-11-06",
-   "al": "2026-11-28",
+   "al": "2026-11-29",
    "valueBets": {
     "n": 0,
     "wins": 0,
@@ -1709,19 +1709,19 @@
   },
   "Goal/NoGoal": {
    "modello": {
-    "n": 120,
-    "hit": 72,
-    "pct": 0.6
+    "n": 124,
+    "hit": 73,
+    "pct": 0.5887
    },
    "sempreGoal": {
-    "n": 120,
+    "n": 124,
     "hit": 66,
-    "pct": 0.55
+    "pct": 0.5323
    },
    "sempreNoGoal": {
-    "n": 120,
-    "hit": 54,
-    "pct": 0.45
+    "n": 124,
+    "hit": 58,
+    "pct": 0.4677
    }
   }
  },
@@ -1732,11 +1732,11 @@
   "gruppi": [
    {
     "big": true,
-    "n": 54,
-    "predOver": 0.67,
-    "actualOver": 0.5185,
-    "gap": -0.1515,
-    "err": 0.068,
+    "n": 55,
+    "predOver": 0.6684,
+    "actualOver": 0.5273,
+    "gap": -0.1411,
+    "err": 0.0673,
     "under": {
      "n": 49,
      "profitUnits": 6.3,
@@ -1746,10 +1746,10 @@
    },
    {
     "big": false,
-    "n": 600,
-    "predOver": 0.6631,
-    "actualOver": 0.63,
-    "gap": -0.0331,
+    "n": 603,
+    "predOver": 0.6628,
+    "actualOver": 0.6285,
+    "gap": -0.0343,
     "err": 0.0197,
     "under": {
      "n": 372,
@@ -1760,9 +1760,9 @@
    }
   ],
   "verdetto": {
-   "differenza": -0.1184,
-   "errore": 0.0708,
-   "volteErrore": 1.67,
+   "differenza": -0.1068,
+   "errore": 0.0701,
+   "volteErrore": 1.52,
    "usabile": false
   }
  },
@@ -7652,6 +7652,42 @@
    "gg": false,
    "d": "2026-11-28",
    "n": "FC Internazionale Milano - Genoa CFC"
+  },
+  "558517": {
+   "h": 1,
+   "a": 0,
+   "o": "1",
+   "ov": false,
+   "gg": false,
+   "d": "2026-11-29",
+   "n": "Udinese Calcio - ACF Fiorentina"
+  },
+  "558509": {
+   "h": 0,
+   "a": 0,
+   "o": "X",
+   "ov": false,
+   "gg": false,
+   "d": "2026-11-29",
+   "n": "US Sassuolo Calcio - SSC Napoli"
+  },
+  "558512": {
+   "h": 4,
+   "a": 0,
+   "o": "1",
+   "ov": true,
+   "gg": false,
+   "d": "2026-11-29",
+   "n": "AS Roma - AC Monza"
+  },
+  "558511": {
+   "h": 3,
+   "a": 0,
+   "o": "1",
+   "ov": true,
+   "gg": false,
+   "d": "2026-11-29",
+   "n": "Como 1907 - Juventus FC"
   }
  }
 }
