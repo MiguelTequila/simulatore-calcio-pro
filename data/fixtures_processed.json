@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T06:54:38.287894+00:00",
+  "updated": "2026-12-15T13:08:27.389670+00:00",
   "modelVersion": "4.0",
   "marketWeight": 0.6,
   "oddsWindowDays": 7,
   "apiCredits": {
     "remaining": "500",
     "used": "0",
-    "checkedAt": "2026-12-14T06:54:38.287894+00:00",
+    "checkedAt": "2026-12-15T13:08:27.389670+00:00",
     "stale": false
   },
   "competitions": {
@@ -14,156 +14,6 @@
       "name": "Serie A",
       "country": "Italy",
       "fixtures": [
-        {
-          "id": 558497,
-          "date": "2026-12-14",
-          "time": "17:30",
-          "matchday": 15,
-          "homeTeam": "Atalanta BC",
-          "homeId": 102,
-          "awayTeam": "Genoa CFC",
-          "awayId": 107,
-          "homeStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
-            "form": "DWDWL",
-            "elo": 1498.0,
-            "played": 14,
-            "gf_pg_home": null,
-            "ga_pg_home": null,
-            "played_home": null
-          },
-          "awayStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
-            "form": "DLWLW",
-            "elo": 1469.0,
-            "played": 14,
-            "gf_pg_away": null,
-            "ga_pg_away": null,
-            "played_away": null
-          },
-          "odds": null,
-          "dataQuality": "full",
-          "prediction": {
-            "lambdaH": 1.898,
-            "lambdaA": 1.159,
-            "rho": 0.05,
-            "lambdaHRaw": 1.898,
-            "lambdaARaw": 1.159,
-            "modelVersion": "4.0",
-            "leagueAvg": 1.482,
-            "lambdaSource": "stima",
-            "marketWeight": 0.6,
-            "p1": 0.551,
-            "px": 0.2132,
-            "p2": 0.2358,
-            "pOver25": 0.5892,
-            "pUnder25": 0.4108,
-            "pGG": 0.5781,
-            "pNG": 0.4219,
-            "topExact": [
-              [
-                "1-1",
-                0.0983
-              ],
-              [
-                "2-1",
-                0.0983
-              ],
-              [
-                "1-0",
-                0.0945
-              ]
-            ],
-            "totalGoalsDist": {
-              "0": 0.0419,
-              "1": 0.1542,
-              "2": 0.2147,
-              "3": 0.2241,
-              "4": 0.1713,
-              "5": 0.1047,
-              "6": 0.0534,
-              "7+": 0.0357
-            },
-            "value": null
-          }
-        },
-        {
-          "id": 558496,
-          "date": "2026-12-14",
-          "time": "19:45",
-          "matchday": 15,
-          "homeTeam": "Juventus FC",
-          "homeId": 109,
-          "awayTeam": "AC Monza",
-          "awayId": 5911,
-          "homeStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
-            "form": "WLWDW",
-            "elo": 1554.0,
-            "played": 14,
-            "gf_pg_home": null,
-            "ga_pg_home": null,
-            "played_home": null
-          },
-          "awayStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
-            "form": "WLWLL",
-            "elo": 1468.0,
-            "played": 14,
-            "gf_pg_away": null,
-            "ga_pg_away": null,
-            "played_away": null
-          },
-          "odds": null,
-          "dataQuality": "full",
-          "prediction": {
-            "lambdaH": 2.098,
-            "lambdaA": 0.987,
-            "rho": 0.05,
-            "lambdaHRaw": 2.098,
-            "lambdaARaw": 0.987,
-            "modelVersion": "4.0",
-            "leagueAvg": 1.482,
-            "lambdaSource": "stima",
-            "marketWeight": 0.6,
-            "p1": 0.6333,
-            "px": 0.1931,
-            "p2": 0.1735,
-            "pOver25": 0.595,
-            "pUnder25": 0.405,
-            "pGG": 0.5454,
-            "pNG": 0.4546,
-            "topExact": [
-              [
-                "1-0",
-                0.1008
-              ],
-              [
-                "2-0",
-                0.1008
-              ],
-              [
-                "2-1",
-                0.0995
-              ]
-            ],
-            "totalGoalsDist": {
-              "0": 0.0411,
-              "1": 0.1508,
-              "2": 0.2132,
-              "3": 0.2241,
-              "4": 0.1728,
-              "5": 0.1066,
-              "6": 0.0548,
-              "7+": 0.0365
-            },
-            "value": null
-          }
-        },
         {
           "id": 558482,
           "date": "2026-12-18",
@@ -196,40 +46,40 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.508,
-            "lambdaA": 1.665,
+            "lambdaH": 1.509,
+            "lambdaA": 1.664,
             "rho": 0.05,
-            "lambdaHRaw": 1.508,
-            "lambdaARaw": 1.665,
+            "lambdaHRaw": 1.509,
+            "lambdaARaw": 1.664,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3544,
-            "px": 0.2242,
-            "p2": 0.4213,
-            "pOver25": 0.6143,
-            "pUnder25": 0.3857,
+            "p1": 0.3549,
+            "px": 0.2243,
+            "p2": 0.4208,
+            "pOver25": 0.6142,
+            "pUnder25": 0.3858,
             "pGG": 0.626,
             "pNG": 0.374,
             "topExact": [
               [
                 "1-1",
-                0.0999
+                0.1
               ],
               [
                 "1-2",
-                0.0876
+                0.0875
               ],
               [
                 "2-1",
-                0.0793
+                0.0794
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0366,
-              "1": 0.1434,
-              "2": 0.2056,
+              "1": 0.1435,
+              "2": 0.2057,
               "3": 0.2231,
               "4": 0.177,
               "5": 0.1123,
@@ -271,22 +121,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.095,
-            "lambdaA": 2.052,
+            "lambdaH": 1.096,
+            "lambdaA": 2.051,
             "rho": 0.05,
-            "lambdaHRaw": 1.095,
-            "lambdaARaw": 2.052,
+            "lambdaHRaw": 1.096,
+            "lambdaARaw": 2.051,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2013,
-            "px": 0.2,
-            "p2": 0.5987,
+            "p1": 0.2018,
+            "px": 0.2002,
+            "p2": 0.5981,
             "pOver25": 0.6085,
             "pUnder25": 0.3915,
-            "pGG": 0.5751,
-            "pNG": 0.4249,
+            "pGG": 0.5753,
+            "pNG": 0.4247,
             "topExact": [
               [
                 "1-2",
@@ -298,7 +148,7 @@
               ],
               [
                 "1-1",
-                0.0918
+                0.0919
               ]
             ],
             "totalGoalsDist": {
@@ -355,8 +205,8 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4852,
-            "px": 0.2267,
+            "p1": 0.4853,
+            "px": 0.2266,
             "p2": 0.2881,
             "pOver25": 0.5705,
             "pUnder25": 0.4295,
@@ -379,7 +229,7 @@
             "totalGoalsDist": {
               "0": 0.0457,
               "1": 0.1632,
-              "2": 0.2207,
+              "2": 0.2206,
               "3": 0.2241,
               "4": 0.1666,
               "5": 0.099,
@@ -421,22 +271,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.73,
+            "lambdaH": 1.731,
             "lambdaA": 1.243,
             "rho": 0.05,
-            "lambdaHRaw": 1.73,
+            "lambdaHRaw": 1.731,
             "lambdaARaw": 1.243,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4937,
-            "px": 0.2256,
-            "p2": 0.2808,
+            "p1": 0.4938,
+            "px": 0.2255,
+            "p2": 0.2807,
             "pOver25": 0.5706,
             "pUnder25": 0.4294,
-            "pGG": 0.5799,
-            "pNG": 0.4201,
+            "pGG": 0.5798,
+            "pNG": 0.4202,
             "topExact": [
               [
                 "1-1",
@@ -484,11 +334,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -497,16 +347,16 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 2.193,
-            "lambdaA": 0.9,
+            "lambdaA": 0.901,
             "rho": 0.05,
             "lambdaHRaw": 2.193,
-            "lambdaARaw": 0.9,
+            "lambdaARaw": 0.901,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6721,
-            "px": 0.1814,
+            "p1": 0.672,
+            "px": 0.1815,
             "p2": 0.1465,
             "pOver25": 0.5967,
             "pUnder25": 0.4033,
@@ -571,18 +421,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.466,
-            "lambdaA": 1.529,
+            "lambdaH": 1.467,
+            "lambdaA": 1.528,
             "rho": 0.05,
-            "lambdaHRaw": 1.466,
-            "lambdaARaw": 1.529,
+            "lambdaHRaw": 1.467,
+            "lambdaARaw": 1.528,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3703,
+            "p1": 0.3706,
             "px": 0.232,
-            "p2": 0.3977,
+            "p2": 0.3975,
             "pOver25": 0.5755,
             "pUnder25": 0.4245,
             "pGG": 0.5967,
@@ -594,7 +444,7 @@
               ],
               [
                 "1-2",
-                0.0858
+                0.0857
               ],
               [
                 "2-1",
@@ -658,8 +508,8 @@
             "p1": 0.5468,
             "px": 0.2178,
             "p2": 0.2354,
-            "pOver25": 0.566,
-            "pUnder25": 0.434,
+            "pOver25": 0.5661,
+            "pUnder25": 0.4339,
             "pGG": 0.5602,
             "pNG": 0.4398,
             "topExact": [
@@ -709,11 +559,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -721,18 +571,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.474,
-            "lambdaA": 1.51,
+            "lambdaH": 1.475,
+            "lambdaA": 1.509,
             "rho": 0.05,
-            "lambdaHRaw": 1.474,
-            "lambdaARaw": 1.51,
+            "lambdaHRaw": 1.475,
+            "lambdaARaw": 1.509,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.376,
+            "p1": 0.3763,
             "px": 0.2325,
-            "p2": 0.3915,
+            "p2": 0.3912,
             "pOver25": 0.5731,
             "pUnder25": 0.4269,
             "pGG": 0.595,
@@ -748,12 +598,12 @@
               ],
               [
                 "2-1",
-                0.083
+                0.0831
               ]
             ],
             "totalGoalsDist": {
               "0": 0.045,
-              "1": 0.1623,
+              "1": 0.1622,
               "2": 0.2197,
               "3": 0.2241,
               "4": 0.1672,
@@ -774,11 +624,11 @@
           "awayTeam": "Udinese Calcio",
           "awayId": 115,
           "homeStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -828,11 +678,11 @@
             ],
             "totalGoalsDist": {
               "0": 0.044,
-              "1": 0.1582,
+              "1": 0.1581,
               "2": 0.218,
               "3": 0.2242,
-              "4": 0.169,
-              "5": 0.1019,
+              "4": 0.1691,
+              "5": 0.102,
               "6": 0.0512,
               "7+": 0.0334
             },
@@ -849,11 +699,11 @@
           "awayTeam": "SSC Napoli",
           "awayId": 113,
           "homeStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -871,18 +721,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.622,
+            "lambdaH": 1.623,
             "lambdaA": 1.388,
             "rho": 0.05,
-            "lambdaHRaw": 1.622,
+            "lambdaHRaw": 1.623,
             "lambdaARaw": 1.388,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4364,
+            "p1": 0.4366,
             "px": 0.2297,
-            "p2": 0.3339,
+            "p2": 0.3337,
             "pOver25": 0.579,
             "pUnder25": 0.421,
             "pGG": 0.5967,
@@ -894,7 +744,7 @@
               ],
               [
                 "2-1",
-                0.09
+                0.0901
               ],
               [
                 "1-0",
@@ -934,11 +784,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -946,20 +796,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.528,
-            "lambdaA": 1.374,
+            "lambdaH": 1.529,
+            "lambdaA": 1.373,
             "rho": 0.05,
-            "lambdaHRaw": 1.528,
-            "lambdaARaw": 1.374,
+            "lambdaHRaw": 1.529,
+            "lambdaARaw": 1.373,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4167,
+            "p1": 0.4169,
             "px": 0.2354,
-            "p2": 0.3479,
-            "pOver25": 0.5543,
-            "pUnder25": 0.4457,
+            "p2": 0.3477,
+            "pOver25": 0.5544,
+            "pUnder25": 0.4456,
             "pGG": 0.579,
             "pNG": 0.421,
             "topExact": [
@@ -978,7 +828,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0492,
-              "1": 0.171,
+              "1": 0.1709,
               "2": 0.2255,
               "3": 0.2237,
               "4": 0.1623,
@@ -1021,22 +871,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.969,
+            "lambdaH": 1.968,
             "lambdaA": 1.01,
             "rho": 0.05,
-            "lambdaHRaw": 1.969,
+            "lambdaHRaw": 1.968,
             "lambdaARaw": 1.01,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6013,
+            "p1": 0.6012,
             "px": 0.205,
-            "p2": 0.1937,
-            "pOver25": 0.5715,
-            "pUnder25": 0.4285,
-            "pGG": 0.5418,
-            "pNG": 0.4582,
+            "p2": 0.1938,
+            "pOver25": 0.5716,
+            "pUnder25": 0.4284,
+            "pGG": 0.5419,
+            "pNG": 0.4581,
             "topExact": [
               [
                 "1-0",
@@ -1048,7 +898,7 @@
               ],
               [
                 "2-0",
-                0.0987
+                0.0986
               ]
             ],
             "totalGoalsDist": {
@@ -1096,22 +946,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.133,
-            "lambdaA": 1.953,
+            "lambdaH": 1.134,
+            "lambdaA": 1.951,
             "rho": 0.05,
-            "lambdaHRaw": 1.133,
-            "lambdaARaw": 1.953,
+            "lambdaHRaw": 1.134,
+            "lambdaARaw": 1.951,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2224,
-            "px": 0.2086,
-            "p2": 0.5689,
-            "pOver25": 0.5953,
-            "pUnder25": 0.4047,
-            "pGG": 0.5765,
-            "pNG": 0.4235,
+            "p1": 0.2229,
+            "px": 0.2088,
+            "p2": 0.5683,
+            "pOver25": 0.5952,
+            "pUnder25": 0.4048,
+            "pGG": 0.5767,
+            "pNG": 0.4233,
             "topExact": [
               [
                 "1-2",
@@ -1119,7 +969,7 @@
               ],
               [
                 "1-1",
-                0.0961
+                0.0962
               ],
               [
                 "0-1",
@@ -1171,30 +1021,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.604,
-            "lambdaA": 0.677,
+            "lambdaH": 2.603,
+            "lambdaA": 0.678,
             "rho": 0.05,
-            "lambdaHRaw": 2.604,
-            "lambdaARaw": 0.677,
+            "lambdaHRaw": 2.603,
+            "lambdaARaw": 0.678,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7888,
-            "px": 0.1335,
-            "p2": 0.0777,
-            "pOver25": 0.6349,
-            "pUnder25": 0.3651,
-            "pGG": 0.4521,
-            "pNG": 0.5479,
+            "p1": 0.7885,
+            "px": 0.1337,
+            "p2": 0.0779,
+            "pOver25": 0.6348,
+            "pUnder25": 0.3652,
+            "pGG": 0.4523,
+            "pNG": 0.5477,
             "topExact": [
               [
                 "2-0",
-                0.1281
+                0.128
               ],
               [
                 "3-0",
-                0.1112
+                0.1111
               ],
               [
                 "1-0",
@@ -1202,9 +1052,9 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.0344,
+              "0": 0.0345,
               "1": 0.1306,
-              "2": 0.2,
+              "2": 0.2001,
               "3": 0.2225,
               "4": 0.1825,
               "5": 0.1198,
@@ -1224,11 +1074,11 @@
           "awayTeam": "AC Milan",
           "awayId": 98,
           "homeStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -1246,18 +1096,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.317,
-            "lambdaA": 1.758,
+            "lambdaH": 1.318,
+            "lambdaA": 1.757,
             "rho": 0.05,
-            "lambdaHRaw": 1.317,
-            "lambdaARaw": 1.758,
+            "lambdaHRaw": 1.318,
+            "lambdaARaw": 1.757,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2934,
-            "px": 0.2229,
-            "p2": 0.4837,
+            "p1": 0.2938,
+            "px": 0.223,
+            "p2": 0.4832,
             "pOver25": 0.5931,
             "pUnder25": 0.4069,
             "pGG": 0.6004,
@@ -1269,7 +1119,7 @@
               ],
               [
                 "1-2",
-                0.0941
+                0.094
               ],
               [
                 "0-1",
@@ -1278,12 +1128,12 @@
             ],
             "totalGoalsDist": {
               "0": 0.0409,
-              "1": 0.1528,
+              "1": 0.1529,
               "2": 0.2132,
               "3": 0.224,
-              "4": 0.1722,
+              "4": 0.1721,
               "5": 0.1059,
-              "6": 0.0543,
+              "6": 0.0542,
               "7+": 0.0369
             },
             "value": null
@@ -1321,22 +1171,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.924,
-            "lambdaA": 0.391,
+            "lambdaH": 2.923,
+            "lambdaA": 0.392,
             "rho": 0.05,
-            "lambdaHRaw": 2.924,
-            "lambdaARaw": 0.391,
+            "lambdaHRaw": 2.923,
+            "lambdaARaw": 0.392,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.8809,
-            "px": 0.0881,
-            "p2": 0.031,
+            "p1": 0.8806,
+            "px": 0.0883,
+            "p2": 0.0311,
             "pOver25": 0.6398,
             "pUnder25": 0.3602,
-            "pGG": 0.304,
-            "pNG": 0.696,
+            "pGG": 0.3045,
+            "pNG": 0.6955,
             "topExact": [
               [
                 "2-0",
@@ -1344,21 +1194,21 @@
               ],
               [
                 "3-0",
-                0.153
+                0.1528
               ],
               [
                 "4-0",
-                0.1118
+                0.1117
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0346,
               "1": 0.1259,
-              "2": 0.1996,
+              "2": 0.1997,
               "3": 0.2229,
               "4": 0.1847,
-              "5": 0.1225,
-              "6": 0.0677,
+              "5": 0.1224,
+              "6": 0.0676,
               "7+": 0.0421
             },
             "value": null
@@ -1384,11 +1234,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -1396,20 +1246,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.421,
-            "lambdaA": 1.683,
+            "lambdaH": 1.422,
+            "lambdaA": 1.682,
             "rho": 0.05,
-            "lambdaHRaw": 1.421,
-            "lambdaARaw": 1.683,
+            "lambdaHRaw": 1.422,
+            "lambdaARaw": 1.682,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3307,
+            "p1": 0.3311,
             "px": 0.2256,
-            "p2": 0.4437,
-            "pOver25": 0.5995,
-            "pUnder25": 0.4005,
+            "p2": 0.4433,
+            "pOver25": 0.5994,
+            "pUnder25": 0.4006,
             "pGG": 0.6121,
             "pNG": 0.3879,
             "topExact": [
@@ -1433,8 +1283,8 @@
               "3": 0.2238,
               "4": 0.1736,
               "5": 0.1078,
-              "6": 0.0558,
-              "7+": 0.0386
+              "6": 0.0557,
+              "7+": 0.0385
             },
             "value": null
           }
@@ -1480,13 +1330,13 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6945,
-            "px": 0.1769,
-            "p2": 0.1286,
+            "p1": 0.6944,
+            "px": 0.177,
+            "p2": 0.1287,
             "pOver25": 0.5757,
             "pUnder25": 0.4243,
-            "pGG": 0.4869,
-            "pNG": 0.5131,
+            "pGG": 0.4871,
+            "pNG": 0.5129,
             "topExact": [
               [
                 "2-0",
@@ -1494,7 +1344,7 @@
               ],
               [
                 "1-0",
-                0.114
+                0.1139
               ],
               [
                 "2-1",
@@ -1546,22 +1396,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.327,
-            "lambdaA": 1.567,
+            "lambdaH": 1.328,
+            "lambdaA": 1.566,
             "rho": 0.05,
-            "lambdaHRaw": 1.327,
-            "lambdaARaw": 1.567,
+            "lambdaHRaw": 1.328,
+            "lambdaARaw": 1.566,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3293,
-            "px": 0.2346,
-            "p2": 0.436,
+            "p1": 0.3296,
+            "px": 0.2347,
+            "p2": 0.4357,
             "pOver25": 0.5525,
             "pUnder25": 0.4475,
-            "pGG": 0.5756,
-            "pNG": 0.4244,
+            "pGG": 0.5757,
+            "pNG": 0.4243,
             "topExact": [
               [
                 "1-1",
@@ -1584,7 +1434,7 @@
               "4": 0.1618,
               "5": 0.0937,
               "6": 0.0452,
-              "7+": 0.0281
+              "7+": 0.0282
             },
             "value": null
           }
@@ -1609,11 +1459,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -1621,20 +1471,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.606,
-            "lambdaA": 1.351,
+            "lambdaH": 1.607,
+            "lambdaA": 1.35,
             "rho": 0.05,
-            "lambdaHRaw": 1.606,
-            "lambdaARaw": 1.351,
+            "lambdaHRaw": 1.607,
+            "lambdaARaw": 1.35,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4405,
+            "p1": 0.4407,
             "px": 0.2316,
-            "p2": 0.3278,
-            "pOver25": 0.5669,
-            "pUnder25": 0.4331,
+            "p2": 0.3277,
+            "pOver25": 0.567,
+            "pUnder25": 0.433,
             "pGG": 0.5866,
             "pNG": 0.4134,
             "topExact": [
@@ -1674,21 +1524,21 @@
           "awayTeam": "AC Monza",
           "awayId": 5911,
           "homeStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -1705,13 +1555,13 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4886,
+            "p1": 0.4887,
             "px": 0.2239,
-            "p2": 0.2875,
+            "p2": 0.2874,
             "pOver25": 0.5838,
             "pUnder25": 0.4162,
-            "pGG": 0.5918,
-            "pNG": 0.4082,
+            "pGG": 0.5917,
+            "pNG": 0.4083,
             "topExact": [
               [
                 "1-1",
@@ -1771,26 +1621,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 0.919,
-            "lambdaA": 2.104,
+            "lambdaH": 0.921,
+            "lambdaA": 2.103,
             "rho": 0.05,
-            "lambdaHRaw": 0.919,
-            "lambdaARaw": 2.104,
+            "lambdaHRaw": 0.921,
+            "lambdaARaw": 2.103,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.1593,
-            "px": 0.1901,
-            "p2": 0.6506,
+            "p1": 0.1597,
+            "px": 0.1903,
+            "p2": 0.65,
             "pOver25": 0.5814,
             "pUnder25": 0.4186,
-            "pGG": 0.523,
-            "pNG": 0.477,
+            "pGG": 0.5234,
+            "pNG": 0.4766,
             "topExact": [
               [
                 "0-2",
-                0.1078
+                0.1077
               ],
               [
                 "0-1",
@@ -1855,17 +1705,17 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7564,
-            "px": 0.1506,
-            "p2": 0.0931,
+            "p1": 0.7561,
+            "px": 0.1507,
+            "p2": 0.0932,
             "pOver25": 0.6022,
             "pUnder25": 0.3978,
-            "pGG": 0.456,
-            "pNG": 0.544,
+            "pGG": 0.4562,
+            "pNG": 0.5438,
             "topExact": [
               [
                 "2-0",
-                0.1294
+                0.1293
               ],
               [
                 "1-0",
@@ -1873,13 +1723,13 @@
               ],
               [
                 "3-0",
-                0.1044
+                0.1043
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0405,
               "1": 0.1456,
-              "2": 0.2117,
+              "2": 0.2118,
               "3": 0.2243,
               "4": 0.1751,
               "5": 0.1093,
@@ -1899,11 +1749,11 @@
           "awayTeam": "Torino FC",
           "awayId": 586,
           "homeStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -1930,13 +1780,13 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5773,
+            "p1": 0.5774,
             "px": 0.2086,
             "p2": 0.214,
             "pOver25": 0.5837,
             "pUnder25": 0.4163,
-            "pGG": 0.5633,
-            "pNG": 0.4367,
+            "pGG": 0.5632,
+            "pNG": 0.4368,
             "topExact": [
               [
                 "2-1",
@@ -1944,7 +1794,7 @@
               ],
               [
                 "1-0",
-                0.0988
+                0.0989
               ],
               [
                 "1-1",
@@ -2005,13 +1855,13 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5259,
+            "p1": 0.5261,
             "px": 0.2164,
-            "p2": 0.2577,
+            "p2": 0.2575,
             "pOver25": 0.5965,
             "pUnder25": 0.4035,
-            "pGG": 0.5925,
-            "pNG": 0.4075,
+            "pGG": 0.5924,
+            "pNG": 0.4076,
             "topExact": [
               [
                 "1-1",
@@ -2028,7 +1878,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0403,
-              "1": 0.151,
+              "1": 0.1511,
               "2": 0.2121,
               "3": 0.2239,
               "4": 0.173,
@@ -2080,9 +1930,9 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4637,
-            "px": 0.231,
-            "p2": 0.3054,
+            "p1": 0.4638,
+            "px": 0.2309,
+            "p2": 0.3052,
             "pOver25": 0.5598,
             "pUnder25": 0.4402,
             "pGG": 0.5773,
@@ -2104,7 +1954,7 @@
             "totalGoalsDist": {
               "0": 0.048,
               "1": 0.1683,
-              "2": 0.224,
+              "2": 0.2239,
               "3": 0.2239,
               "4": 0.1638,
               "5": 0.0958,
@@ -2124,11 +1974,11 @@
           "awayTeam": "Como 1907",
           "awayId": 7397,
           "homeStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -2147,17 +1997,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.461,
-            "lambdaA": 1.565,
+            "lambdaA": 1.564,
             "rho": 0.05,
             "lambdaHRaw": 1.461,
-            "lambdaARaw": 1.565,
+            "lambdaARaw": 1.564,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.362,
+            "p1": 0.3623,
             "px": 0.2305,
-            "p2": 0.4075,
+            "p2": 0.4072,
             "pOver25": 0.5823,
             "pUnder25": 0.4177,
             "pGG": 0.6017,
@@ -2221,20 +2071,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.078,
+            "lambdaH": 2.077,
             "lambdaA": 1.133,
             "rho": 0.05,
-            "lambdaHRaw": 2.078,
+            "lambdaHRaw": 2.077,
             "lambdaARaw": 1.133,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5952,
+            "p1": 0.5951,
             "px": 0.1989,
-            "p2": 0.2059,
-            "pOver25": 0.6217,
-            "pUnder25": 0.3783,
+            "p2": 0.206,
+            "pOver25": 0.6216,
+            "pUnder25": 0.3784,
             "pGG": 0.588,
             "pNG": 0.412,
             "topExact": [
@@ -2254,7 +2104,7 @@
             "totalGoalsDist": {
               "0": 0.0357,
               "1": 0.1392,
-              "2": 0.2034,
+              "2": 0.2035,
               "3": 0.2228,
               "4": 0.1788,
               "5": 0.1148,
@@ -2307,11 +2157,11 @@
             "marketWeight": 0.6,
             "p1": 0.5368,
             "px": 0.2154,
-            "p2": 0.2478,
+            "p2": 0.2477,
             "pOver25": 0.5914,
             "pUnder25": 0.4086,
-            "pGG": 0.5849,
-            "pNG": 0.4151,
+            "pGG": 0.5848,
+            "pNG": 0.4152,
             "topExact": [
               [
                 "1-1",
@@ -2372,25 +2222,25 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.848,
-            "lambdaA": 1.055,
+            "lambdaA": 1.056,
             "rho": 0.05,
             "lambdaHRaw": 1.848,
-            "lambdaARaw": 1.055,
+            "lambdaARaw": 1.056,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5642,
+            "p1": 0.5641,
             "px": 0.2162,
-            "p2": 0.2196,
+            "p2": 0.2197,
             "pOver25": 0.5545,
             "pUnder25": 0.4455,
-            "pGG": 0.5438,
-            "pNG": 0.4562,
+            "pGG": 0.5439,
+            "pNG": 0.4561,
             "topExact": [
               [
                 "1-0",
-                0.1068
+                0.1067
               ],
               [
                 "1-1",
@@ -2408,7 +2258,7 @@
               "3": 0.2238,
               "4": 0.1625,
               "5": 0.0943,
-              "6": 0.0456,
+              "6": 0.0457,
               "7+": 0.0282
             },
             "value": null
@@ -2424,11 +2274,11 @@
           "awayTeam": "Frosinone Calcio",
           "awayId": 470,
           "homeStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -2446,20 +2296,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.637,
-            "lambdaA": 1.581,
+            "lambdaH": 1.638,
+            "lambdaA": 1.58,
             "rho": 0.05,
-            "lambdaHRaw": 1.637,
-            "lambdaARaw": 1.581,
+            "lambdaHRaw": 1.638,
+            "lambdaARaw": 1.58,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4004,
+            "p1": 0.4007,
             "px": 0.2232,
-            "p2": 0.3764,
-            "pOver25": 0.6236,
-            "pUnder25": 0.3764,
+            "p2": 0.3761,
+            "pOver25": 0.6235,
+            "pUnder25": 0.3765,
             "pGG": 0.6344,
             "pNG": 0.3656,
             "topExact": [
@@ -2479,7 +2329,7 @@
             "totalGoalsDist": {
               "0": 0.0349,
               "1": 0.1393,
-              "2": 0.2022,
+              "2": 0.2023,
               "3": 0.2225,
               "4": 0.179,
               "5": 0.1152,
@@ -2530,7 +2380,7 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5956,
+            "p1": 0.5957,
             "px": 0.2026,
             "p2": 0.2018,
             "pOver25": 0.5962,
@@ -2584,11 +2434,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -2605,9 +2455,9 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5382,
+            "p1": 0.5383,
             "px": 0.2195,
-            "p2": 0.2423,
+            "p2": 0.2422,
             "pOver25": 0.565,
             "pUnder25": 0.435,
             "pGG": 0.5623,
@@ -2672,17 +2522,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.594,
-            "lambdaA": 1.387,
+            "lambdaA": 1.386,
             "rho": 0.05,
             "lambdaHRaw": 1.594,
-            "lambdaARaw": 1.387,
+            "lambdaARaw": 1.386,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.43,
+            "p1": 0.4301,
             "px": 0.2313,
-            "p2": 0.3387,
+            "p2": 0.3385,
             "pOver25": 0.5723,
             "pUnder25": 0.4277,
             "pGG": 0.5921,
@@ -2704,7 +2554,7 @@
             "totalGoalsDist": {
               "0": 0.0452,
               "1": 0.1626,
-              "2": 0.22,
+              "2": 0.2199,
               "3": 0.2241,
               "4": 0.167,
               "5": 0.0996,
@@ -2822,19 +2672,19 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.647,
-            "lambdaA": 1.245,
+            "lambdaA": 1.244,
             "rho": 0.05,
             "lambdaHRaw": 1.647,
-            "lambdaARaw": 1.245,
+            "lambdaARaw": 1.244,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4735,
+            "p1": 0.4736,
             "px": 0.2314,
-            "p2": 0.2951,
-            "pOver25": 0.5518,
-            "pUnder25": 0.4482,
+            "p2": 0.295,
+            "pOver25": 0.5519,
+            "pUnder25": 0.4481,
             "pGG": 0.569,
             "pNG": 0.431,
             "topExact": [
@@ -2858,7 +2708,7 @@
               "3": 0.2237,
               "4": 0.1617,
               "5": 0.0935,
-              "6": 0.045,
+              "6": 0.0451,
               "7+": 0.028
             },
             "value": null
@@ -2884,11 +2734,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -2905,9 +2755,9 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4954,
+            "p1": 0.4955,
             "px": 0.2205,
-            "p2": 0.2841,
+            "p2": 0.284,
             "pOver25": 0.5989,
             "pUnder25": 0.4011,
             "pGG": 0.6025,
@@ -2928,7 +2778,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0397,
-              "1": 0.1501,
+              "1": 0.1502,
               "2": 0.2112,
               "3": 0.2238,
               "4": 0.1735,
@@ -2959,11 +2809,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -2982,7 +2832,7 @@
             "marketWeight": 0.6,
             "p1": 0.6164,
             "px": 0.1948,
-            "p2": 0.1888,
+            "p2": 0.1887,
             "pOver25": 0.6143,
             "pUnder25": 0.3857,
             "pGG": 0.5715,
@@ -3007,9 +2857,9 @@
               "2": 0.2063,
               "3": 0.2233,
               "4": 0.1772,
-              "5": 0.1126,
+              "5": 0.1125,
               "6": 0.0596,
-              "7+": 0.0417
+              "7+": 0.0416
             },
             "value": null
           }
@@ -3046,20 +2896,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.703,
+            "lambdaH": 1.704,
             "lambdaA": 1.252,
             "rho": 0.05,
-            "lambdaHRaw": 1.703,
+            "lambdaHRaw": 1.704,
             "lambdaARaw": 1.252,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4852,
+            "p1": 0.4854,
             "px": 0.2273,
-            "p2": 0.2875,
-            "pOver25": 0.5666,
-            "pUnder25": 0.4334,
+            "p2": 0.2873,
+            "pOver25": 0.5667,
+            "pUnder25": 0.4333,
             "pGG": 0.5785,
             "pNG": 0.4215,
             "topExact": [
@@ -3121,22 +2971,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.29,
+            "lambdaH": 1.291,
             "lambdaA": 1.677,
             "rho": 0.05,
-            "lambdaHRaw": 1.29,
+            "lambdaHRaw": 1.291,
             "lambdaARaw": 1.677,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3007,
-            "px": 0.2285,
-            "p2": 0.4708,
+            "p1": 0.301,
+            "px": 0.2286,
+            "p2": 0.4704,
             "pOver25": 0.5692,
             "pUnder25": 0.4308,
-            "pGG": 0.5836,
-            "pNG": 0.4164,
+            "pGG": 0.5837,
+            "pNG": 0.4163,
             "topExact": [
               [
                 "1-1",
@@ -3196,26 +3046,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.158,
-            "lambdaA": 0.909,
+            "lambdaH": 2.157,
+            "lambdaA": 0.91,
             "rho": 0.05,
-            "lambdaHRaw": 2.158,
-            "lambdaARaw": 0.909,
+            "lambdaHRaw": 2.157,
+            "lambdaARaw": 0.91,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6632,
+            "p1": 0.6631,
             "px": 0.185,
-            "p2": 0.1518,
-            "pOver25": 0.591,
-            "pUnder25": 0.409,
-            "pGG": 0.5235,
-            "pNG": 0.4765,
+            "p2": 0.1519,
+            "pOver25": 0.5909,
+            "pUnder25": 0.4091,
+            "pGG": 0.5236,
+            "pNG": 0.4764,
             "topExact": [
               [
                 "2-0",
-                0.1086
+                0.1085
               ],
               [
                 "1-0",
@@ -3271,22 +3121,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.119,
-            "lambdaA": 1.971,
+            "lambdaH": 1.12,
+            "lambdaA": 1.97,
             "rho": 0.05,
-            "lambdaHRaw": 1.119,
-            "lambdaARaw": 1.971,
+            "lambdaHRaw": 1.12,
+            "lambdaARaw": 1.97,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2169,
-            "px": 0.207,
-            "p2": 0.5761,
+            "p1": 0.2173,
+            "px": 0.2071,
+            "p2": 0.5756,
             "pOver25": 0.5961,
             "pUnder25": 0.4039,
-            "pGG": 0.5743,
-            "pNG": 0.4257,
+            "pGG": 0.5745,
+            "pNG": 0.4255,
             "topExact": [
               [
                 "1-2",
@@ -3303,7 +3153,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0406,
-              "1": 0.1508,
+              "1": 0.1509,
               "2": 0.2125,
               "3": 0.224,
               "4": 0.173,
@@ -3324,21 +3174,21 @@
           "awayTeam": "Genoa CFC",
           "awayId": 107,
           "homeStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -3422,17 +3272,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.777,
-            "lambdaA": 1.231,
+            "lambdaA": 1.23,
             "rho": 0.05,
             "lambdaHRaw": 1.777,
-            "lambdaARaw": 1.231,
+            "lambdaARaw": 1.23,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5073,
+            "p1": 0.5074,
             "px": 0.2223,
-            "p2": 0.2704,
+            "p2": 0.2703,
             "pOver25": 0.5783,
             "pUnder25": 0.4217,
             "pGG": 0.5827,
@@ -3448,7 +3298,7 @@
               ],
               [
                 "1-0",
-                0.0932
+                0.0933
               ]
             ],
             "totalGoalsDist": {
@@ -3496,22 +3346,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.25,
-            "lambdaA": 1.645,
+            "lambdaH": 1.251,
+            "lambdaA": 1.644,
             "rho": 0.05,
-            "lambdaHRaw": 1.25,
-            "lambdaARaw": 1.645,
+            "lambdaHRaw": 1.251,
+            "lambdaARaw": 1.644,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2968,
-            "px": 0.2314,
-            "p2": 0.4717,
+            "p1": 0.2971,
+            "px": 0.2315,
+            "p2": 0.4714,
             "pOver25": 0.5527,
             "pUnder25": 0.4473,
-            "pGG": 0.57,
-            "pNG": 0.43,
+            "pGG": 0.5701,
+            "pNG": 0.4299,
             "topExact": [
               [
                 "1-1",
@@ -3519,7 +3369,7 @@
               ],
               [
                 "0-1",
-                0.0967
+                0.0966
               ],
               [
                 "1-2",
@@ -3559,11 +3409,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -3571,22 +3421,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.625,
-            "lambdaA": 1.471,
+            "lambdaH": 1.626,
+            "lambdaA": 1.47,
             "rho": 0.05,
-            "lambdaHRaw": 1.625,
-            "lambdaARaw": 1.471,
+            "lambdaHRaw": 1.626,
+            "lambdaARaw": 1.47,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4198,
+            "p1": 0.4201,
             "px": 0.2272,
-            "p2": 0.353,
-            "pOver25": 0.5979,
-            "pUnder25": 0.4021,
-            "pGG": 0.6132,
-            "pNG": 0.3868,
+            "p2": 0.3527,
+            "pOver25": 0.5978,
+            "pUnder25": 0.4022,
+            "pGG": 0.6131,
+            "pNG": 0.3869,
             "topExact": [
               [
                 "1-1",
@@ -3646,22 +3496,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.005,
+            "lambdaH": 2.004,
             "lambdaA": 1.004,
             "rho": 0.05,
-            "lambdaHRaw": 2.005,
+            "lambdaHRaw": 2.004,
             "lambdaARaw": 1.004,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6102,
+            "p1": 0.6101,
             "px": 0.2017,
-            "p2": 0.1881,
+            "p2": 0.1882,
             "pOver25": 0.5783,
             "pUnder25": 0.4217,
-            "pGG": 0.5432,
-            "pNG": 0.4568,
+            "pGG": 0.5433,
+            "pNG": 0.4567,
             "topExact": [
               [
                 "1-0",
@@ -3673,7 +3523,7 @@
               ],
               [
                 "2-0",
-                0.0993
+                0.0992
               ]
             ],
             "totalGoalsDist": {
@@ -3730,7 +3580,7 @@
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6207,
+            "p1": 0.6206,
             "px": 0.1989,
             "p2": 0.1805,
             "pOver25": 0.579,
@@ -3744,7 +3594,7 @@
               ],
               [
                 "2-0",
-                0.1015
+                0.1014
               ],
               [
                 "2-1",
@@ -3796,22 +3646,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.274,
-            "lambdaA": 1.784,
+            "lambdaH": 1.275,
+            "lambdaA": 1.783,
             "rho": 0.05,
-            "lambdaHRaw": 1.274,
-            "lambdaARaw": 1.784,
+            "lambdaHRaw": 1.275,
+            "lambdaARaw": 1.783,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2792,
-            "px": 0.2216,
-            "p2": 0.4993,
+            "p1": 0.2796,
+            "px": 0.2217,
+            "p2": 0.4988,
             "pOver25": 0.5894,
             "pUnder25": 0.4106,
-            "pGG": 0.5938,
-            "pNG": 0.4062,
+            "pGG": 0.5939,
+            "pNG": 0.4061,
             "topExact": [
               [
                 "1-1",
@@ -3849,11 +3699,11 @@
           "awayTeam": "AS Roma",
           "awayId": 100,
           "homeStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -3871,30 +3721,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.22,
-            "lambdaA": 1.935,
+            "lambdaH": 1.221,
+            "lambdaA": 1.934,
             "rho": 0.05,
-            "lambdaHRaw": 1.22,
-            "lambdaARaw": 1.935,
+            "lambdaHRaw": 1.221,
+            "lambdaARaw": 1.934,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2441,
-            "px": 0.2109,
-            "p2": 0.545,
+            "p1": 0.2445,
+            "px": 0.211,
+            "p2": 0.5444,
             "pOver25": 0.6103,
             "pUnder25": 0.3897,
-            "pGG": 0.5979,
-            "pNG": 0.4021,
+            "pGG": 0.598,
+            "pNG": 0.402,
             "topExact": [
               [
                 "1-2",
-                0.0975
+                0.0974
               ],
               [
                 "1-1",
-                0.0957
+                0.0958
               ],
               [
                 "0-1",
@@ -3909,7 +3759,7 @@
               "4": 0.1762,
               "5": 0.1112,
               "6": 0.0585,
-              "7+": 0.0411
+              "7+": 0.041
             },
             "value": null
           }
@@ -3946,18 +3796,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.469,
+            "lambdaH": 1.47,
             "lambdaA": 1.525,
             "rho": 0.05,
-            "lambdaHRaw": 1.469,
+            "lambdaHRaw": 1.47,
             "lambdaARaw": 1.525,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3715,
+            "p1": 0.3718,
             "px": 0.232,
-            "p2": 0.3964,
+            "p2": 0.3961,
             "pOver25": 0.5754,
             "pUnder25": 0.4246,
             "pGG": 0.5967,
@@ -3973,7 +3823,7 @@
               ],
               [
                 "2-1",
-                0.0824
+                0.0825
               ]
             ],
             "totalGoalsDist": {
@@ -3999,11 +3849,11 @@
           "awayTeam": "Cagliari Calcio",
           "awayId": 104,
           "homeStats": {
-            "gf_pg": 1.64,
-            "ga_pg": 1.07,
+            "gf_pg": 1.6,
+            "ga_pg": 1.13,
             "form": "WLWDW",
             "elo": 1554.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -4022,19 +3872,19 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.976,
-            "lambdaA": 0.978,
+            "lambdaA": 0.979,
             "rho": 0.05,
             "lambdaHRaw": 1.976,
-            "lambdaARaw": 0.978,
+            "lambdaARaw": 0.979,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6105,
+            "p1": 0.6104,
             "px": 0.2035,
-            "p2": 0.186,
-            "pOver25": 0.5661,
-            "pUnder25": 0.4339,
+            "p2": 0.1861,
+            "pOver25": 0.5662,
+            "pUnder25": 0.4338,
             "pGG": 0.5325,
             "pNG": 0.4675,
             "topExact": [
@@ -4096,30 +3946,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.675,
-            "lambdaA": 0.497,
+            "lambdaH": 2.674,
+            "lambdaA": 0.498,
             "rho": 0.05,
-            "lambdaHRaw": 2.675,
-            "lambdaARaw": 0.497,
+            "lambdaHRaw": 2.674,
+            "lambdaARaw": 0.498,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.8352,
-            "px": 0.1143,
-            "p2": 0.0505,
+            "p1": 0.8349,
+            "px": 0.1145,
+            "p2": 0.0506,
             "pOver25": 0.6118,
             "pUnder25": 0.3882,
-            "pGG": 0.3619,
-            "pNG": 0.6381,
+            "pGG": 0.3623,
+            "pNG": 0.6377,
             "topExact": [
               [
                 "2-0",
-                0.1509
+                0.1508
               ],
               [
                 "3-0",
-                0.1345
+                0.1344
               ],
               [
                 "1-0",
@@ -4171,26 +4021,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.911,
-            "lambdaA": 1.179,
+            "lambdaH": 1.912,
+            "lambdaA": 1.178,
             "rho": 0.05,
-            "lambdaHRaw": 1.911,
-            "lambdaARaw": 1.179,
+            "lambdaHRaw": 1.912,
+            "lambdaARaw": 1.178,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
             "p1": 0.5494,
             "px": 0.2123,
-            "p2": 0.2383,
-            "pOver25": 0.5964,
-            "pUnder25": 0.4036,
+            "p2": 0.2382,
+            "pOver25": 0.5963,
+            "pUnder25": 0.4037,
             "pGG": 0.5847,
             "pNG": 0.4153,
             "topExact": [
               [
                 "2-1",
-                0.098
+                0.0981
               ],
               [
                 "1-1",
@@ -4247,21 +4097,21 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.604,
-            "lambdaA": 1.549,
+            "lambdaA": 1.548,
             "rho": 0.05,
             "lambdaHRaw": 1.604,
-            "lambdaARaw": 1.549,
+            "lambdaARaw": 1.548,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.399,
+            "p1": 0.3993,
             "px": 0.2257,
-            "p2": 0.3754,
+            "p2": 0.375,
             "pOver25": 0.6099,
             "pUnder25": 0.3901,
-            "pGG": 0.6237,
-            "pNG": 0.3763,
+            "pGG": 0.6236,
+            "pNG": 0.3764,
             "topExact": [
               [
                 "1-1",
@@ -4273,16 +4123,16 @@
               ],
               [
                 "1-2",
-                0.0823
+                0.0822
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0375,
-              "1": 0.1454,
+              "1": 0.1455,
               "2": 0.2072,
               "3": 0.2233,
               "4": 0.176,
-              "5": 0.111,
+              "5": 0.1109,
               "6": 0.0583,
               "7+": 0.0413
             },
@@ -4321,20 +4171,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 3.011,
+            "lambdaH": 3.01,
             "lambdaA": 0.3,
             "rho": 0.05,
-            "lambdaHRaw": 3.011,
+            "lambdaHRaw": 3.01,
             "lambdaARaw": 0.3,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.9037,
-            "px": 0.0753,
+            "p1": 0.9036,
+            "px": 0.0754,
             "p2": 0.021,
-            "pOver25": 0.6384,
-            "pUnder25": 0.3616,
+            "pOver25": 0.6381,
+            "pUnder25": 0.3619,
             "pGG": 0.2446,
             "pNG": 0.7554,
             "topExact": [
@@ -4344,21 +4194,21 @@
               ],
               [
                 "2-0",
-                0.1674
+                0.1675
               ],
               [
                 "4-0",
-                0.1265
+                0.1264
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0353,
-              "1": 0.1256,
-              "2": 0.2007,
+              "1": 0.1257,
+              "2": 0.2009,
               "3": 0.2234,
               "4": 0.1849,
-              "5": 0.1225,
-              "6": 0.0676,
+              "5": 0.1224,
+              "6": 0.0675,
               "7+": 0.04
             },
             "value": null
@@ -4384,11 +4234,11 @@
             "played_home": null
           },
           "awayStats": {
-            "gf_pg": 1.79,
-            "ga_pg": 1.93,
+            "gf_pg": 1.87,
+            "ga_pg": 1.8,
             "form": "DWDWL",
             "elo": 1498.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_away": null,
             "ga_pg_away": null,
             "played_away": null
@@ -4449,11 +4299,11 @@
           "awayTeam": "Parma Calcio 1913",
           "awayId": 112,
           "homeStats": {
-            "gf_pg": 1.07,
-            "ga_pg": 1.57,
+            "gf_pg": 1.0,
+            "ga_pg": 1.67,
             "form": "DLWLW",
             "elo": 1469.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -4483,8 +4333,8 @@
             "p1": 0.5277,
             "px": 0.2221,
             "p2": 0.2502,
-            "pOver25": 0.5607,
-            "pUnder25": 0.4393,
+            "pOver25": 0.5608,
+            "pUnder25": 0.4392,
             "pGG": 0.5623,
             "pNG": 0.4377,
             "topExact": [
@@ -4502,9 +4352,9 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.048,
-              "1": 0.1675,
-              "2": 0.2239,
+              "0": 0.0479,
+              "1": 0.1674,
+              "2": 0.2238,
               "3": 0.224,
               "4": 0.1641,
               "5": 0.0962,
@@ -4546,16 +4396,16 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.759,
+            "lambdaH": 1.76,
             "lambdaA": 1.161,
             "rho": 0.05,
-            "lambdaHRaw": 1.759,
+            "lambdaHRaw": 1.76,
             "lambdaARaw": 1.161,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5191,
+            "p1": 0.5192,
             "px": 0.2239,
             "p2": 0.2569,
             "pOver25": 0.5585,
@@ -4599,11 +4449,11 @@
           "awayTeam": "SS Lazio",
           "awayId": 110,
           "homeStats": {
-            "gf_pg": 1.57,
-            "ga_pg": 2.07,
+            "gf_pg": 1.6,
+            "ga_pg": 2.0,
             "form": "WLWLL",
             "elo": 1468.0,
-            "played": 14,
+            "played": 15,
             "gf_pg_home": null,
             "ga_pg_home": null,
             "played_home": null
@@ -4621,22 +4471,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.228,
-            "lambdaA": 1.869,
+            "lambdaH": 1.229,
+            "lambdaA": 1.868,
             "rho": 0.05,
-            "lambdaHRaw": 1.228,
-            "lambdaARaw": 1.869,
+            "lambdaHRaw": 1.229,
+            "lambdaARaw": 1.868,
             "modelVersion": "4.0",
             "leagueAvg": 1.482,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2554,
-            "px": 0.2157,
-            "p2": 0.5288,
-            "pOver25": 0.5979,
-            "pUnder25": 0.4021,
-            "pGG": 0.5927,
-            "pNG": 0.4073,
+            "p1": 0.2559,
+            "px": 0.2158,
+            "p2": 0.5283,
+            "pOver25": 0.5978,
+            "pUnder25": 0.4022,
+            "pGG": 0.5928,
+            "pNG": 0.4072,
             "topExact": [
               [
                 "1-1",
@@ -4653,11 +4503,11 @@
             ],
             "totalGoalsDist": {
               "0": 0.04,
-              "1": 0.1504,
+              "1": 0.1505,
               "2": 0.2117,
               "3": 0.2239,
               "4": 0.1733,
-              "5": 0.1074,
+              "5": 0.1073,
               "6": 0.0554,
               "7+": 0.0379
             },
