@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:47:25.136077+00:00",
+  "updated": "2026-12-25T21:48:04.671643+00:00",
   "modelVersion": "4.0",
   "marketWeight": 0.6,
   "oddsWindowDays": 7,
@@ -55,9 +55,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4427,
+            "p1": 0.4429,
             "px": 0.2326,
-            "p2": 0.3247,
+            "p2": 0.3246,
             "pOver25": 0.561,
             "pUnder25": 0.439,
             "pGG": 0.5815,
@@ -121,22 +121,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.951,
+            "lambdaH": 1.95,
             "lambdaA": 1.06,
             "rho": 0.05,
-            "lambdaHRaw": 1.951,
+            "lambdaHRaw": 1.95,
             "lambdaARaw": 1.06,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5856,
+            "p1": 0.5855,
             "px": 0.2076,
-            "p2": 0.2068,
+            "p2": 0.2069,
             "pOver25": 0.5787,
             "pUnder25": 0.4213,
-            "pGG": 0.5553,
-            "pNG": 0.4447,
+            "pGG": 0.5554,
+            "pNG": 0.4446,
             "topExact": [
               [
                 "1-0",
@@ -196,26 +196,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 0.983,
-            "lambdaA": 2.197,
+            "lambdaH": 0.984,
+            "lambdaA": 2.195,
             "rho": 0.05,
-            "lambdaHRaw": 0.983,
-            "lambdaARaw": 2.197,
+            "lambdaHRaw": 0.984,
+            "lambdaARaw": 2.195,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.162,
-            "px": 0.1846,
-            "p2": 0.6534,
-            "pOver25": 0.6152,
-            "pUnder25": 0.3848,
-            "pGG": 0.5517,
-            "pNG": 0.4483,
+            "p1": 0.1624,
+            "px": 0.1848,
+            "p2": 0.6528,
+            "pOver25": 0.6151,
+            "pUnder25": 0.3849,
+            "pGG": 0.552,
+            "pNG": 0.448,
             "topExact": [
               [
                 "0-2",
-                0.1005
+                0.1004
               ],
               [
                 "1-2",
@@ -231,9 +231,9 @@
               "1": 0.1415,
               "2": 0.2062,
               "3": 0.2233,
-              "4": 0.1776,
+              "4": 0.1775,
               "5": 0.1129,
-              "6": 0.0599,
+              "6": 0.0598,
               "7+": 0.0415
             },
             "value": null
@@ -271,30 +271,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.626,
-            "lambdaA": 0.735,
+            "lambdaH": 2.625,
+            "lambdaA": 0.736,
             "rho": 0.05,
-            "lambdaHRaw": 2.626,
-            "lambdaARaw": 0.735,
+            "lambdaHRaw": 2.625,
+            "lambdaARaw": 0.736,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7793,
-            "px": 0.1359,
-            "p2": 0.0847,
-            "pOver25": 0.6508,
-            "pUnder25": 0.3492,
-            "pGG": 0.4794,
-            "pNG": 0.5206,
+            "p1": 0.779,
+            "px": 0.1361,
+            "p2": 0.0849,
+            "pOver25": 0.6507,
+            "pUnder25": 0.3493,
+            "pGG": 0.4797,
+            "pNG": 0.5203,
             "topExact": [
               [
                 "2-0",
-                0.1203
+                0.1202
               ],
               [
                 "3-0",
-                0.1053
+                0.1052
               ],
               [
                 "1-0",
@@ -306,10 +306,10 @@
               "1": 0.124,
               "2": 0.1937,
               "3": 0.2208,
-              "4": 0.1856,
+              "4": 0.1855,
               "5": 0.1247,
               "6": 0.0699,
-              "7+": 0.0498
+              "7+": 0.0497
             },
             "value": null
           }
@@ -346,22 +346,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.405,
-            "lambdaA": 1.704,
+            "lambdaH": 1.406,
+            "lambdaA": 1.703,
             "rho": 0.05,
-            "lambdaHRaw": 1.405,
-            "lambdaARaw": 1.704,
+            "lambdaHRaw": 1.406,
+            "lambdaARaw": 1.703,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3233,
+            "p1": 0.3237,
             "px": 0.2248,
-            "p2": 0.4519,
+            "p2": 0.4515,
             "pOver25": 0.6006,
             "pUnder25": 0.3994,
-            "pGG": 0.6119,
-            "pNG": 0.3881,
+            "pGG": 0.612,
+            "pNG": 0.388,
             "topExact": [
               [
                 "1-1",
@@ -378,7 +378,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0393,
-              "1": 0.1495,
+              "1": 0.1496,
               "2": 0.2105,
               "3": 0.2237,
               "4": 0.1739,
@@ -421,34 +421,34 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.939,
-            "lambdaA": 0.451,
+            "lambdaH": 2.938,
+            "lambdaA": 0.452,
             "rho": 0.05,
-            "lambdaHRaw": 2.939,
-            "lambdaARaw": 0.451,
+            "lambdaHRaw": 2.938,
+            "lambdaARaw": 0.452,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.8715,
-            "px": 0.0921,
-            "p2": 0.0364,
+            "p1": 0.8712,
+            "px": 0.0922,
+            "p2": 0.0366,
             "pOver25": 0.6547,
             "pUnder25": 0.3453,
-            "pGG": 0.3416,
-            "pNG": 0.6584,
+            "pGG": 0.342,
+            "pNG": 0.658,
             "topExact": [
               [
                 "2-0",
-                0.1471
+                0.147
               ],
               [
                 "3-0",
-                0.1441
+                0.144
               ],
               [
                 "4-0",
-                0.1059
+                0.1057
               ]
             ],
             "totalGoalsDist": {
@@ -497,19 +497,19 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.433,
-            "lambdaA": 1.712,
+            "lambdaA": 1.711,
             "rho": 0.05,
             "lambdaHRaw": 1.433,
-            "lambdaARaw": 1.712,
+            "lambdaARaw": 1.711,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3282,
-            "px": 0.2237,
-            "p2": 0.4481,
-            "pOver25": 0.6083,
-            "pUnder25": 0.3917,
+            "p1": 0.3286,
+            "px": 0.2238,
+            "p2": 0.4477,
+            "pOver25": 0.6082,
+            "pUnder25": 0.3918,
             "pGG": 0.6186,
             "pNG": 0.3814,
             "topExact": [
@@ -523,7 +523,7 @@
               ],
               [
                 "0-1",
-                0.0791
+                0.079
               ]
             ],
             "totalGoalsDist": {
@@ -572,25 +572,25 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 2.262,
-            "lambdaA": 0.793,
+            "lambdaA": 0.794,
             "rho": 0.05,
             "lambdaHRaw": 2.262,
-            "lambdaARaw": 0.793,
+            "lambdaARaw": 0.794,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7097,
+            "p1": 0.7095,
             "px": 0.17,
-            "p2": 0.1203,
+            "p2": 0.1204,
             "pOver25": 0.5882,
             "pUnder25": 0.4118,
-            "pGG": 0.4863,
-            "pNG": 0.5137,
+            "pGG": 0.4865,
+            "pNG": 0.5135,
             "topExact": [
               [
                 "2-0",
-                0.1208
+                0.1207
               ],
               [
                 "1-0",
@@ -646,18 +646,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.289,
-            "lambdaA": 1.67,
+            "lambdaH": 1.29,
+            "lambdaA": 1.669,
             "rho": 0.05,
-            "lambdaHRaw": 1.289,
-            "lambdaARaw": 1.67,
+            "lambdaHRaw": 1.29,
+            "lambdaARaw": 1.669,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3018,
-            "px": 0.229,
-            "p2": 0.4692,
+            "p1": 0.3021,
+            "px": 0.2291,
+            "p2": 0.4689,
             "pOver25": 0.5674,
             "pUnder25": 0.4326,
             "pGG": 0.5825,
@@ -669,7 +669,7 @@
               ],
               [
                 "1-2",
-                0.0933
+                0.0932
               ],
               [
                 "0-1",
@@ -722,17 +722,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.604,
-            "lambdaA": 1.401,
+            "lambdaA": 1.4,
             "rho": 0.05,
             "lambdaHRaw": 1.604,
-            "lambdaARaw": 1.401,
+            "lambdaARaw": 1.4,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4292,
+            "p1": 0.4294,
             "px": 0.2304,
-            "p2": 0.3403,
+            "p2": 0.3402,
             "pOver25": 0.5776,
             "pUnder25": 0.4224,
             "pGG": 0.5964,
@@ -797,17 +797,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.509,
-            "lambdaA": 1.551,
+            "lambdaA": 1.55,
             "rho": 0.05,
             "lambdaHRaw": 1.509,
-            "lambdaARaw": 1.551,
+            "lambdaARaw": 1.55,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3762,
+            "p1": 0.3764,
             "px": 0.2294,
-            "p2": 0.3945,
+            "p2": 0.3942,
             "pOver25": 0.5898,
             "pUnder25": 0.4102,
             "pGG": 0.6081,
@@ -823,7 +823,7 @@
               ],
               [
                 "2-1",
-                0.0828
+                0.0829
               ]
             ],
             "totalGoalsDist": {
@@ -871,30 +871,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 0.991,
-            "lambdaA": 2.075,
+            "lambdaH": 0.992,
+            "lambdaA": 2.074,
             "rho": 0.05,
-            "lambdaHRaw": 0.991,
-            "lambdaARaw": 2.075,
+            "lambdaHRaw": 0.992,
+            "lambdaARaw": 2.074,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.177,
-            "px": 0.1952,
-            "p2": 0.6278,
+            "p1": 0.1774,
+            "px": 0.1954,
+            "p2": 0.6272,
             "pOver25": 0.5908,
             "pUnder25": 0.4092,
-            "pGG": 0.5449,
-            "pNG": 0.4551,
+            "pGG": 0.5452,
+            "pNG": 0.4548,
             "topExact": [
               [
                 "0-1",
-                0.1017
+                0.1016
               ],
               [
                 "0-2",
-                0.1005
+                0.1004
               ],
               [
                 "1-2",
@@ -947,25 +947,25 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 2.424,
-            "lambdaA": 0.739,
+            "lambdaA": 0.74,
             "rho": 0.05,
             "lambdaHRaw": 2.424,
-            "lambdaARaw": 0.739,
+            "lambdaARaw": 0.74,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7489,
-            "px": 0.1525,
-            "p2": 0.0985,
-            "pOver25": 0.6111,
-            "pUnder25": 0.3889,
-            "pGG": 0.4723,
-            "pNG": 0.5277,
+            "p1": 0.7487,
+            "px": 0.1526,
+            "p2": 0.0987,
+            "pOver25": 0.611,
+            "pUnder25": 0.389,
+            "pGG": 0.4725,
+            "pNG": 0.5275,
             "topExact": [
               [
                 "2-0",
-                0.1247
+                0.1246
               ],
               [
                 "1-0",
@@ -973,7 +973,7 @@
               ],
               [
                 "3-0",
-                0.1008
+                0.1007
               ]
             ],
             "totalGoalsDist": {
@@ -1096,22 +1096,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.714,
-            "lambdaA": 1.455,
+            "lambdaH": 1.715,
+            "lambdaA": 1.454,
             "rho": 0.05,
-            "lambdaHRaw": 1.714,
-            "lambdaARaw": 1.455,
+            "lambdaHRaw": 1.715,
+            "lambdaARaw": 1.454,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4439,
+            "p1": 0.4441,
             "px": 0.2231,
-            "p2": 0.3329,
+            "p2": 0.3327,
             "pOver25": 0.6134,
             "pUnder25": 0.3866,
-            "pGG": 0.6232,
-            "pNG": 0.3768,
+            "pGG": 0.6231,
+            "pNG": 0.3769,
             "topExact": [
               [
                 "1-1",
@@ -1180,7 +1180,7 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4557,
+            "p1": 0.4558,
             "px": 0.229,
             "p2": 0.3153,
             "pOver25": 0.5749,
@@ -1202,7 +1202,7 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.0447,
+              "0": 0.0446,
               "1": 0.1613,
               "2": 0.2192,
               "3": 0.2241,
@@ -1246,18 +1246,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.483,
-            "lambdaA": 1.585,
+            "lambdaH": 1.484,
+            "lambdaA": 1.584,
             "rho": 0.05,
-            "lambdaHRaw": 1.483,
-            "lambdaARaw": 1.585,
+            "lambdaHRaw": 1.484,
+            "lambdaARaw": 1.584,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3635,
+            "p1": 0.3638,
             "px": 0.2288,
-            "p2": 0.4077,
+            "p2": 0.4074,
             "pOver25": 0.5916,
             "pUnder25": 0.4084,
             "pGG": 0.609,
@@ -1269,11 +1269,11 @@
               ],
               [
                 "1-2",
-                0.0867
+                0.0866
               ],
               [
                 "2-1",
-                0.0811
+                0.0812
               ]
             ],
             "totalGoalsDist": {
@@ -1284,7 +1284,7 @@
               "4": 0.1718,
               "5": 0.1054,
               "6": 0.0539,
-              "7+": 0.0367
+              "7+": 0.0366
             },
             "value": null
           }
@@ -1330,11 +1330,11 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6047,
+            "p1": 0.6046,
             "px": 0.194,
-            "p2": 0.2013,
-            "pOver25": 0.6403,
-            "pUnder25": 0.3597,
+            "p2": 0.2014,
+            "pOver25": 0.6402,
+            "pUnder25": 0.3598,
             "pGG": 0.5998,
             "pNG": 0.4002,
             "topExact": [
@@ -1353,12 +1353,12 @@
             ],
             "totalGoalsDist": {
               "0": 0.0323,
-              "1": 0.1309,
+              "1": 0.131,
               "2": 0.1965,
               "3": 0.2213,
               "4": 0.1826,
               "5": 0.1206,
-              "6": 0.0664,
+              "6": 0.0663,
               "7+": 0.0494
             },
             "value": null
@@ -1397,10 +1397,10 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.872,
-            "lambdaA": 1.252,
+            "lambdaA": 1.251,
             "rho": 0.05,
             "lambdaHRaw": 1.872,
-            "lambdaARaw": 1.252,
+            "lambdaARaw": 1.251,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
@@ -1482,11 +1482,11 @@
             "marketWeight": 0.6,
             "p1": 0.5548,
             "px": 0.2166,
-            "p2": 0.2285,
-            "pOver25": 0.5635,
-            "pUnder25": 0.4365,
-            "pGG": 0.5551,
-            "pNG": 0.4449,
+            "p2": 0.2286,
+            "pOver25": 0.5636,
+            "pUnder25": 0.4364,
+            "pGG": 0.5552,
+            "pNG": 0.4448,
             "topExact": [
               [
                 "1-0",
@@ -1547,21 +1547,21 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.883,
-            "lambdaA": 1.422,
+            "lambdaA": 1.421,
             "rho": 0.05,
             "lambdaHRaw": 1.883,
-            "lambdaARaw": 1.422,
+            "lambdaARaw": 1.421,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4889,
+            "p1": 0.4891,
             "px": 0.2143,
-            "p2": 0.2967,
-            "pOver25": 0.6412,
-            "pUnder25": 0.3588,
-            "pGG": 0.6382,
-            "pNG": 0.3618,
+            "p2": 0.2966,
+            "pOver25": 0.6411,
+            "pUnder25": 0.3589,
+            "pGG": 0.6381,
+            "pNG": 0.3619,
             "topExact": [
               [
                 "1-1",
@@ -1579,11 +1579,11 @@
             "totalGoalsDist": {
               "0": 0.0318,
               "1": 0.1313,
-              "2": 0.1957,
+              "2": 0.1958,
               "3": 0.221,
               "4": 0.1826,
-              "5": 0.1207,
-              "6": 0.0665,
+              "5": 0.1206,
+              "6": 0.0664,
               "7+": 0.0504
             },
             "value": null
@@ -1622,17 +1622,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.892,
-            "lambdaA": 1.227,
+            "lambdaA": 1.226,
             "rho": 0.05,
             "lambdaHRaw": 1.892,
-            "lambdaARaw": 1.227,
+            "lambdaARaw": 1.226,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.534,
+            "p1": 0.5341,
             "px": 0.2141,
-            "p2": 0.2519,
+            "p2": 0.2518,
             "pOver25": 0.6025,
             "pUnder25": 0.3975,
             "pGG": 0.5949,
@@ -1705,13 +1705,13 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5968,
+            "p1": 0.5967,
             "px": 0.2051,
-            "p2": 0.1981,
+            "p2": 0.1982,
             "pOver25": 0.5778,
             "pUnder25": 0.4222,
-            "pGG": 0.5494,
-            "pNG": 0.4506,
+            "pGG": 0.5495,
+            "pNG": 0.4505,
             "topExact": [
               [
                 "1-0",
@@ -1729,7 +1729,7 @@
             "totalGoalsDist": {
               "0": 0.0445,
               "1": 0.159,
-              "2": 0.2188,
+              "2": 0.2187,
               "3": 0.2243,
               "4": 0.1686,
               "5": 0.1013,
@@ -1771,18 +1771,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.546,
+            "lambdaH": 1.547,
             "lambdaA": 1.494,
             "rho": 0.05,
-            "lambdaHRaw": 1.546,
+            "lambdaHRaw": 1.547,
             "lambdaARaw": 1.494,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3963,
+            "p1": 0.3965,
             "px": 0.2301,
-            "p2": 0.3735,
+            "p2": 0.3734,
             "pOver25": 0.5856,
             "pUnder25": 0.4144,
             "pGG": 0.6047,
@@ -1794,11 +1794,11 @@
               ],
               [
                 "2-1",
-                0.0854
+                0.0855
               ],
               [
                 "1-2",
-                0.0826
+                0.0825
               ]
             ],
             "totalGoalsDist": {
@@ -1855,7 +1855,7 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5387,
+            "p1": 0.5388,
             "px": 0.2141,
             "p2": 0.2471,
             "pOver25": 0.5972,
@@ -1921,20 +1921,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.629,
-            "lambdaA": 1.317,
+            "lambdaH": 1.63,
+            "lambdaA": 1.316,
             "rho": 0.05,
-            "lambdaHRaw": 1.629,
-            "lambdaARaw": 1.317,
+            "lambdaHRaw": 1.63,
+            "lambdaARaw": 1.316,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
             "p1": 0.4535,
             "px": 0.2311,
-            "p2": 0.3155,
-            "pOver25": 0.5644,
-            "pUnder25": 0.4356,
+            "p2": 0.3154,
+            "pOver25": 0.5645,
+            "pUnder25": 0.4355,
             "pGG": 0.5828,
             "pNG": 0.4172,
             "topExact": [
@@ -1996,18 +1996,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.722,
+            "lambdaH": 1.723,
             "lambdaA": 1.407,
             "rho": 0.05,
-            "lambdaHRaw": 1.722,
+            "lambdaHRaw": 1.723,
             "lambdaARaw": 1.407,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4558,
+            "p1": 0.456,
             "px": 0.2237,
-            "p2": 0.3205,
+            "p2": 0.3203,
             "pOver25": 0.6049,
             "pUnder25": 0.3951,
             "pGG": 0.6148,
@@ -2019,7 +2019,7 @@
               ],
               [
                 "2-1",
-                0.0913
+                0.0914
               ],
               [
                 "1-0",
@@ -2072,25 +2072,25 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 2.064,
-            "lambdaA": 1.154,
+            "lambdaA": 1.153,
             "rho": 0.05,
             "lambdaHRaw": 2.064,
-            "lambdaARaw": 1.154,
+            "lambdaARaw": 1.153,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5876,
+            "p1": 0.5877,
             "px": 0.2004,
             "p2": 0.212,
-            "pOver25": 0.6233,
-            "pUnder25": 0.3767,
-            "pGG": 0.5927,
-            "pNG": 0.4073,
+            "pOver25": 0.6232,
+            "pUnder25": 0.3768,
+            "pGG": 0.5926,
+            "pNG": 0.4074,
             "topExact": [
               [
                 "2-1",
-                0.0985
+                0.0986
               ],
               [
                 "1-1",
@@ -2146,18 +2146,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.634,
+            "lambdaH": 1.635,
             "lambdaA": 1.365,
             "rho": 0.05,
-            "lambdaHRaw": 1.634,
+            "lambdaHRaw": 1.635,
             "lambdaARaw": 1.365,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4441,
+            "p1": 0.4443,
             "px": 0.2296,
-            "p2": 0.3263,
+            "p2": 0.3261,
             "pOver25": 0.5766,
             "pUnder25": 0.4234,
             "pGG": 0.5938,
@@ -2169,7 +2169,7 @@
               ],
               [
                 "2-1",
-                0.0908
+                0.0909
               ],
               [
                 "1-0",
@@ -2221,22 +2221,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.337,
-            "lambdaA": 1.675,
+            "lambdaH": 1.338,
+            "lambdaA": 1.674,
             "rho": 0.05,
-            "lambdaHRaw": 1.337,
-            "lambdaARaw": 1.675,
+            "lambdaHRaw": 1.338,
+            "lambdaARaw": 1.674,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3123,
+            "p1": 0.3126,
             "px": 0.2278,
-            "p2": 0.4599,
+            "p2": 0.4596,
             "pOver25": 0.5794,
             "pUnder25": 0.4206,
-            "pGG": 0.5937,
-            "pNG": 0.4063,
+            "pGG": 0.5938,
+            "pNG": 0.4062,
             "topExact": [
               [
                 "1-1",
@@ -2296,26 +2296,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 0.984,
-            "lambdaA": 2.194,
+            "lambdaH": 0.986,
+            "lambdaA": 2.193,
             "rho": 0.05,
-            "lambdaHRaw": 0.984,
-            "lambdaARaw": 2.194,
+            "lambdaHRaw": 0.986,
+            "lambdaARaw": 2.193,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.1625,
-            "px": 0.1849,
-            "p2": 0.6525,
+            "p1": 0.1629,
+            "px": 0.1851,
+            "p2": 0.652,
             "pOver25": 0.6148,
             "pUnder25": 0.3852,
-            "pGG": 0.5519,
-            "pNG": 0.4481,
+            "pGG": 0.5522,
+            "pNG": 0.4478,
             "topExact": [
               [
                 "0-2",
-                0.1004
+                0.1003
               ],
               [
                 "1-2",
@@ -2323,18 +2323,18 @@
               ],
               [
                 "0-1",
-                0.0961
+                0.096
               ]
             ],
             "totalGoalsDist": {
               "0": 0.0372,
-              "1": 0.1416,
+              "1": 0.1417,
               "2": 0.2063,
               "3": 0.2233,
               "4": 0.1775,
               "5": 0.1128,
               "6": 0.0598,
-              "7+": 0.0415
+              "7+": 0.0414
             },
             "value": null
           }
@@ -2371,22 +2371,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.378,
-            "lambdaA": 1.822,
+            "lambdaH": 1.379,
+            "lambdaA": 1.821,
             "rho": 0.05,
-            "lambdaHRaw": 1.378,
-            "lambdaARaw": 1.822,
+            "lambdaHRaw": 1.379,
+            "lambdaARaw": 1.821,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2969,
+            "p1": 0.2973,
             "px": 0.2183,
-            "p2": 0.4848,
+            "p2": 0.4844,
             "pOver25": 0.6199,
             "pUnder25": 0.3801,
-            "pGG": 0.6218,
-            "pNG": 0.3782,
+            "pGG": 0.6219,
+            "pNG": 0.3781,
             "topExact": [
               [
                 "1-1",
@@ -2403,12 +2403,12 @@
             ],
             "totalGoalsDist": {
               "0": 0.0357,
-              "1": 0.1407,
+              "1": 0.1408,
               "2": 0.2037,
               "3": 0.2228,
               "4": 0.1782,
               "5": 0.1141,
-              "6": 0.0609,
+              "6": 0.0608,
               "7+": 0.044
             },
             "value": null
@@ -2446,22 +2446,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.243,
-            "lambdaA": 1.687,
+            "lambdaH": 1.244,
+            "lambdaA": 1.686,
             "rho": 0.05,
-            "lambdaHRaw": 1.243,
-            "lambdaARaw": 1.687,
+            "lambdaHRaw": 1.244,
+            "lambdaARaw": 1.686,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.288,
-            "px": 0.2286,
-            "p2": 0.4834,
+            "p1": 0.2882,
+            "px": 0.2287,
+            "p2": 0.4831,
             "pOver25": 0.5607,
             "pUnder25": 0.4393,
-            "pGG": 0.5741,
-            "pNG": 0.4259,
+            "pGG": 0.5742,
+            "pNG": 0.4258,
             "topExact": [
               [
                 "1-1",
@@ -2530,7 +2530,7 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6266,
+            "p1": 0.6265,
             "px": 0.1949,
             "p2": 0.1786,
             "pOver25": 0.5956,
@@ -2540,7 +2540,7 @@
             "topExact": [
               [
                 "1-0",
-                0.1
+                0.0999
               ],
               [
                 "2-1",
@@ -2596,22 +2596,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.06,
+            "lambdaH": 2.059,
             "lambdaA": 1.009,
             "rho": 0.05,
-            "lambdaHRaw": 2.06,
+            "lambdaHRaw": 2.059,
             "lambdaARaw": 1.009,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6204,
+            "p1": 0.6203,
             "px": 0.1971,
-            "p2": 0.1825,
+            "p2": 0.1826,
             "pOver25": 0.5914,
             "pUnder25": 0.4086,
-            "pGG": 0.5494,
-            "pNG": 0.4506,
+            "pGG": 0.5495,
+            "pNG": 0.4505,
             "topExact": [
               [
                 "1-0",
@@ -2680,9 +2680,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4412,
+            "p1": 0.4414,
             "px": 0.2277,
-            "p2": 0.331,
+            "p2": 0.3309,
             "pOver25": 0.5882,
             "pUnder25": 0.4118,
             "pGG": 0.6034,
@@ -2755,11 +2755,11 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3973,
+            "p1": 0.3975,
             "px": 0.2253,
-            "p2": 0.3775,
-            "pOver25": 0.6122,
-            "pUnder25": 0.3878,
+            "p2": 0.3772,
+            "pOver25": 0.6121,
+            "pUnder25": 0.3879,
             "pGG": 0.6255,
             "pNG": 0.3745,
             "topExact": [
@@ -2773,7 +2773,7 @@
               ],
               [
                 "1-2",
-                0.0825
+                0.0824
               ]
             ],
             "totalGoalsDist": {
@@ -2782,9 +2782,9 @@
               "2": 0.2064,
               "3": 0.2232,
               "4": 0.1765,
-              "5": 0.1117,
+              "5": 0.1116,
               "6": 0.0589,
-              "7+": 0.042
+              "7+": 0.0419
             },
             "value": null
           }
@@ -2821,22 +2821,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.078,
+            "lambdaH": 2.077,
             "lambdaA": 1.004,
             "rho": 0.05,
-            "lambdaHRaw": 2.078,
+            "lambdaHRaw": 2.077,
             "lambdaARaw": 1.004,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6252,
+            "p1": 0.6251,
             "px": 0.1954,
             "p2": 0.1794,
-            "pOver25": 0.5943,
-            "pUnder25": 0.4057,
-            "pGG": 0.5493,
-            "pNG": 0.4507,
+            "pOver25": 0.5942,
+            "pUnder25": 0.4058,
+            "pGG": 0.5494,
+            "pNG": 0.4506,
             "topExact": [
               [
                 "1-0",
@@ -2856,7 +2856,7 @@
               "1": 0.1512,
               "2": 0.2134,
               "3": 0.2241,
-              "4": 0.1727,
+              "4": 0.1726,
               "5": 0.1064,
               "6": 0.0546,
               "7+": 0.0364
@@ -2905,13 +2905,13 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6442,
+            "p1": 0.6441,
             "px": 0.1915,
-            "p2": 0.1643,
+            "p2": 0.1644,
             "pOver25": 0.585,
             "pUnder25": 0.415,
-            "pGG": 0.5302,
-            "pNG": 0.4698,
+            "pGG": 0.5303,
+            "pNG": 0.4697,
             "topExact": [
               [
                 "2-0",
@@ -2971,18 +2971,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.338,
-            "lambdaA": 1.791,
+            "lambdaH": 1.339,
+            "lambdaA": 1.79,
             "rho": 0.05,
-            "lambdaHRaw": 1.338,
-            "lambdaARaw": 1.791,
+            "lambdaHRaw": 1.339,
+            "lambdaARaw": 1.79,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2929,
+            "p1": 0.2934,
             "px": 0.2206,
-            "p2": 0.4865,
+            "p2": 0.486,
             "pOver25": 0.6049,
             "pUnder25": 0.3951,
             "pGG": 0.6094,
@@ -2994,7 +2994,7 @@
               ],
               [
                 "1-2",
-                0.094
+                0.0939
               ],
               [
                 "0-1",
@@ -3046,10 +3046,10 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.859,
+            "lambdaH": 1.86,
             "lambdaA": 1.235,
             "rho": 0.05,
-            "lambdaHRaw": 1.859,
+            "lambdaHRaw": 1.86,
             "lambdaARaw": 1.235,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
@@ -3057,9 +3057,9 @@
             "marketWeight": 0.6,
             "p1": 0.525,
             "px": 0.2164,
-            "p2": 0.2586,
-            "pOver25": 0.5974,
-            "pUnder25": 0.4026,
+            "p2": 0.2585,
+            "pOver25": 0.5973,
+            "pUnder25": 0.4027,
             "pGG": 0.5934,
             "pNG": 0.4066,
             "topExact": [
@@ -3121,18 +3121,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.405,
+            "lambdaH": 1.406,
             "lambdaA": 1.633,
             "rho": 0.05,
-            "lambdaHRaw": 1.405,
+            "lambdaHRaw": 1.406,
             "lambdaARaw": 1.633,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.336,
+            "p1": 0.3363,
             "px": 0.2287,
-            "p2": 0.4353,
+            "p2": 0.4351,
             "pOver25": 0.5852,
             "pUnder25": 0.4148,
             "pGG": 0.6018,
@@ -3148,7 +3148,7 @@
               ],
               [
                 "0-1",
-                0.0838
+                0.0837
               ]
             ],
             "totalGoalsDist": {
@@ -3197,21 +3197,21 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.799,
-            "lambdaA": 1.356,
+            "lambdaA": 1.355,
             "rho": 0.05,
             "lambdaHRaw": 1.799,
-            "lambdaARaw": 1.356,
+            "lambdaARaw": 1.355,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4845,
+            "p1": 0.4847,
             "px": 0.2199,
-            "p2": 0.2956,
-            "pOver25": 0.6104,
-            "pUnder25": 0.3896,
-            "pGG": 0.6142,
-            "pNG": 0.3858,
+            "p2": 0.2954,
+            "pOver25": 0.6103,
+            "pUnder25": 0.3897,
+            "pGG": 0.6141,
+            "pNG": 0.3859,
             "topExact": [
               [
                 "1-1",
@@ -3229,7 +3229,7 @@
             "totalGoalsDist": {
               "0": 0.0375,
               "1": 0.145,
-              "2": 0.2071,
+              "2": 0.2072,
               "3": 0.2233,
               "4": 0.1761,
               "5": 0.1111,
@@ -3271,22 +3271,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.753,
-            "lambdaA": 0.482,
+            "lambdaH": 2.752,
+            "lambdaA": 0.483,
             "rho": 0.05,
-            "lambdaHRaw": 2.753,
-            "lambdaARaw": 0.482,
+            "lambdaHRaw": 2.752,
+            "lambdaARaw": 0.483,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.847,
-            "px": 0.1073,
-            "p2": 0.0457,
+            "p1": 0.8467,
+            "px": 0.1074,
+            "p2": 0.0459,
             "pOver25": 0.6246,
             "pUnder25": 0.3754,
-            "pGG": 0.3553,
-            "pNG": 0.6447,
+            "pGG": 0.3558,
+            "pNG": 0.6442,
             "topExact": [
               [
                 "2-0",
@@ -3294,7 +3294,7 @@
               ],
               [
                 "3-0",
-                0.1379
+                0.1377
               ],
               [
                 "1-0",
@@ -3304,9 +3304,9 @@
             "totalGoalsDist": {
               "0": 0.037,
               "1": 0.1335,
-              "2": 0.2048,
+              "2": 0.2049,
               "3": 0.2237,
-              "4": 0.181,
+              "4": 0.1809,
               "5": 0.1171,
               "6": 0.0631,
               "7+": 0.0397
@@ -3346,30 +3346,30 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.709,
-            "lambdaA": 0.518,
+            "lambdaH": 2.708,
+            "lambdaA": 0.519,
             "rho": 0.05,
-            "lambdaHRaw": 2.709,
-            "lambdaARaw": 0.518,
+            "lambdaHRaw": 2.708,
+            "lambdaARaw": 0.519,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.8348,
-            "px": 0.1134,
-            "p2": 0.0517,
+            "p1": 0.8346,
+            "px": 0.1136,
+            "p2": 0.0519,
             "pOver25": 0.6232,
             "pUnder25": 0.3768,
-            "pGG": 0.3746,
-            "pNG": 0.6254,
+            "pGG": 0.375,
+            "pNG": 0.625,
             "topExact": [
               [
                 "2-0",
-                0.1465
+                0.1464
               ],
               [
                 "3-0",
-                0.1323
+                0.1322
               ],
               [
                 "1-0",
@@ -3421,18 +3421,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.712,
-            "lambdaA": 1.259,
+            "lambdaH": 1.713,
+            "lambdaA": 1.258,
             "rho": 0.05,
-            "lambdaHRaw": 1.712,
-            "lambdaARaw": 1.259,
+            "lambdaHRaw": 1.713,
+            "lambdaARaw": 1.258,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.486,
+            "p1": 0.4861,
             "px": 0.2266,
-            "p2": 0.2874,
+            "p2": 0.2873,
             "pOver25": 0.5701,
             "pUnder25": 0.4299,
             "pGG": 0.5812,
@@ -3452,7 +3452,7 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.0458,
+              "0": 0.0457,
               "1": 0.1634,
               "2": 0.2208,
               "3": 0.2241,
@@ -3505,7 +3505,7 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5093,
+            "p1": 0.5094,
             "px": 0.2237,
             "p2": 0.267,
             "pOver25": 0.5688,
@@ -3532,7 +3532,7 @@
               "2": 0.2212,
               "3": 0.2241,
               "4": 0.1662,
-              "5": 0.0985,
+              "5": 0.0986,
               "6": 0.0487,
               "7+": 0.0313
             },
@@ -3572,17 +3572,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.503,
-            "lambdaA": 1.717,
+            "lambdaA": 1.716,
             "rho": 0.05,
             "lambdaHRaw": 1.503,
-            "lambdaARaw": 1.717,
+            "lambdaARaw": 1.716,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3435,
+            "p1": 0.3439,
             "px": 0.2219,
-            "p2": 0.4346,
+            "p2": 0.4342,
             "pOver25": 0.624,
             "pUnder25": 0.376,
             "pGG": 0.6326,
@@ -3594,11 +3594,11 @@
               ],
               [
                 "1-2",
-                0.0886
+                0.0885
               ],
               [
                 "2-1",
-                0.0775
+                0.0776
               ]
             ],
             "totalGoalsDist": {
@@ -3646,26 +3646,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.993,
+            "lambdaH": 1.992,
             "lambdaA": 0.994,
             "rho": 0.05,
-            "lambdaHRaw": 1.993,
+            "lambdaHRaw": 1.992,
             "lambdaARaw": 0.994,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6102,
+            "p1": 0.6101,
             "px": 0.2025,
-            "p2": 0.1874,
+            "p2": 0.1875,
             "pOver25": 0.5734,
             "pUnder25": 0.4266,
-            "pGG": 0.5389,
-            "pNG": 0.4611,
+            "pGG": 0.539,
+            "pNG": 0.461,
             "topExact": [
               [
                 "1-0",
-                0.1057
+                0.1056
               ],
               [
                 "2-0",
@@ -3721,22 +3721,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.226,
-            "lambdaA": 1.945,
+            "lambdaH": 1.227,
+            "lambdaA": 1.944,
             "rho": 0.05,
-            "lambdaHRaw": 1.226,
-            "lambdaARaw": 1.945,
+            "lambdaHRaw": 1.227,
+            "lambdaARaw": 1.944,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2439,
+            "p1": 0.2443,
             "px": 0.2103,
-            "p2": 0.5459,
+            "p2": 0.5454,
             "pOver25": 0.6137,
             "pUnder25": 0.3863,
-            "pGG": 0.6005,
-            "pNG": 0.3995,
+            "pGG": 0.6006,
+            "pNG": 0.3994,
             "topExact": [
               [
                 "1-2",
@@ -3744,11 +3744,11 @@
               ],
               [
                 "1-1",
-                0.0951
+                0.0952
               ],
               [
                 "0-1",
-                0.0867
+                0.0866
               ]
             ],
             "totalGoalsDist": {
@@ -3797,17 +3797,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.807,
-            "lambdaA": 1.241,
+            "lambdaA": 1.24,
             "rho": 0.05,
             "lambdaHRaw": 1.807,
-            "lambdaARaw": 1.241,
+            "lambdaARaw": 1.24,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
             "p1": 0.5119,
             "px": 0.2202,
-            "p2": 0.268,
+            "p2": 0.2679,
             "pOver25": 0.5871,
             "pUnder25": 0.4129,
             "pGG": 0.5887,
@@ -3872,25 +3872,25 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.297,
-            "lambdaA": 1.884,
+            "lambdaA": 1.883,
             "rho": 0.05,
             "lambdaHRaw": 1.297,
-            "lambdaARaw": 1.884,
+            "lambdaARaw": 1.883,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2686,
-            "px": 0.2148,
-            "p2": 0.5166,
-            "pOver25": 0.6157,
-            "pUnder25": 0.3843,
-            "pGG": 0.6109,
-            "pNG": 0.3891,
+            "p1": 0.269,
+            "px": 0.2149,
+            "p2": 0.5161,
+            "pOver25": 0.6156,
+            "pUnder25": 0.3844,
+            "pGG": 0.611,
+            "pNG": 0.389,
             "topExact": [
               [
                 "1-1",
-                0.0965
+                0.0966
               ],
               [
                 "1-2",
@@ -3898,7 +3898,7 @@
               ],
               [
                 "0-1",
-                0.0835
+                0.0834
               ]
             ],
             "totalGoalsDist": {
@@ -3906,10 +3906,10 @@
               "1": 0.1425,
               "2": 0.2053,
               "3": 0.2231,
-              "4": 0.1774,
+              "4": 0.1773,
               "5": 0.1128,
               "6": 0.0598,
-              "7+": 0.0427
+              "7+": 0.0426
             },
             "value": null
           }
@@ -3955,9 +3955,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4741,
+            "p1": 0.4742,
             "px": 0.2187,
-            "p2": 0.3072,
+            "p2": 0.3071,
             "pOver25": 0.6243,
             "pUnder25": 0.3757,
             "pGG": 0.6274,
@@ -3979,7 +3979,7 @@
             "totalGoalsDist": {
               "0": 0.0348,
               "1": 0.1388,
-              "2": 0.202,
+              "2": 0.2021,
               "3": 0.2225,
               "4": 0.1792,
               "5": 0.1154,
@@ -4022,21 +4022,21 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.325,
-            "lambdaA": 1.706,
+            "lambdaA": 1.705,
             "rho": 0.05,
             "lambdaHRaw": 1.325,
-            "lambdaARaw": 1.706,
+            "lambdaARaw": 1.705,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3041,
-            "px": 0.2261,
-            "p2": 0.4698,
+            "p1": 0.3044,
+            "px": 0.2262,
+            "p2": 0.4694,
             "pOver25": 0.5834,
             "pUnder25": 0.4166,
-            "pGG": 0.5952,
-            "pNG": 0.4048,
+            "pGG": 0.5953,
+            "pNG": 0.4047,
             "topExact": [
               [
                 "1-1",
@@ -4048,7 +4048,7 @@
               ],
               [
                 "0-1",
-                0.0879
+                0.0878
               ]
             ],
             "totalGoalsDist": {
@@ -4096,22 +4096,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.242,
-            "lambdaA": 1.81,
+            "lambdaH": 1.243,
+            "lambdaA": 1.809,
             "rho": 0.05,
-            "lambdaHRaw": 1.242,
-            "lambdaARaw": 1.81,
+            "lambdaHRaw": 1.243,
+            "lambdaARaw": 1.809,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2677,
-            "px": 0.2199,
-            "p2": 0.5123,
+            "p1": 0.2681,
+            "px": 0.22,
+            "p2": 0.5119,
             "pOver25": 0.5881,
             "pUnder25": 0.4119,
-            "pGG": 0.5894,
-            "pNG": 0.4106,
+            "pGG": 0.5895,
+            "pNG": 0.4105,
             "topExact": [
               [
                 "1-1",
@@ -4171,18 +4171,18 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.76,
-            "lambdaA": 1.246,
+            "lambdaH": 1.761,
+            "lambdaA": 1.245,
             "rho": 0.05,
-            "lambdaHRaw": 1.76,
-            "lambdaARaw": 1.246,
+            "lambdaHRaw": 1.761,
+            "lambdaARaw": 1.245,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.5,
+            "p1": 0.5002,
             "px": 0.2234,
-            "p2": 0.2765,
+            "p2": 0.2764,
             "pOver25": 0.5779,
             "pUnder25": 0.4221,
             "pGG": 0.5842,
@@ -4190,7 +4190,7 @@
             "topExact": [
               [
                 "1-1",
-                0.1032
+                0.1031
               ],
               [
                 "2-1",
@@ -4246,20 +4246,20 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.657,
+            "lambdaH": 1.658,
             "lambdaA": 1.27,
             "rho": 0.05,
-            "lambdaHRaw": 1.657,
+            "lambdaHRaw": 1.658,
             "lambdaARaw": 1.27,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.4705,
+            "p1": 0.4706,
             "px": 0.2302,
-            "p2": 0.2993,
-            "pOver25": 0.5601,
-            "pUnder25": 0.4399,
+            "p2": 0.2992,
+            "pOver25": 0.5602,
+            "pUnder25": 0.4398,
             "pGG": 0.5763,
             "pNG": 0.4237,
             "topExact": [
@@ -4278,11 +4278,11 @@
             ],
             "totalGoalsDist": {
               "0": 0.0479,
-              "1": 0.1681,
-              "2": 0.2239,
+              "1": 0.168,
+              "2": 0.2238,
               "3": 0.2239,
               "4": 0.1639,
-              "5": 0.0959,
+              "5": 0.096,
               "6": 0.0468,
               "7+": 0.0296
             },
@@ -4330,13 +4330,13 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6578,
+            "p1": 0.6576,
             "px": 0.1824,
-            "p2": 0.1598,
+            "p2": 0.16,
             "pOver25": 0.6222,
             "pUnder25": 0.3778,
-            "pGG": 0.5553,
-            "pNG": 0.4447,
+            "pGG": 0.5554,
+            "pNG": 0.4446,
             "topExact": [
               [
                 "2-0",
@@ -4352,7 +4352,7 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.0358,
+              "0": 0.0359,
               "1": 0.1383,
               "2": 0.2036,
               "3": 0.2229,
@@ -4396,34 +4396,34 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.589,
+            "lambdaH": 2.588,
             "lambdaA": 0.546,
             "rho": 0.05,
-            "lambdaHRaw": 2.589,
+            "lambdaHRaw": 2.588,
             "lambdaARaw": 0.546,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.8147,
-            "px": 0.1249,
-            "p2": 0.0604,
+            "p1": 0.8145,
+            "px": 0.125,
+            "p2": 0.0605,
             "pOver25": 0.6042,
             "pUnder25": 0.3958,
-            "pGG": 0.3856,
-            "pNG": 0.6144,
+            "pGG": 0.386,
+            "pNG": 0.614,
             "topExact": [
               [
                 "2-0",
-                0.1466
+                0.1465
               ],
               [
                 "3-0",
-                0.1265
+                0.1264
               ],
               [
                 "1-0",
-                0.1164
+                0.1163
               ]
             ],
             "totalGoalsDist": {
@@ -4472,17 +4472,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.536,
-            "lambdaA": 1.607,
+            "lambdaA": 1.606,
             "rho": 0.05,
             "lambdaHRaw": 1.536,
-            "lambdaARaw": 1.607,
+            "lambdaARaw": 1.606,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3718,
+            "p1": 0.372,
             "px": 0.226,
-            "p2": 0.4022,
+            "p2": 0.402,
             "pOver25": 0.6078,
             "pUnder25": 0.3922,
             "pGG": 0.622,
@@ -4555,13 +4555,13 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.686,
-            "px": 0.1759,
-            "p2": 0.1381,
+            "p1": 0.6858,
+            "px": 0.176,
+            "p2": 0.1382,
             "pOver25": 0.6048,
             "pUnder25": 0.3952,
-            "pGG": 0.5204,
-            "pNG": 0.4796,
+            "pGG": 0.5205,
+            "pNG": 0.4795,
             "topExact": [
               [
                 "2-0",
@@ -4578,7 +4578,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0394,
-              "1": 0.1456,
+              "1": 0.1457,
               "2": 0.2101,
               "3": 0.2239,
               "4": 0.1753,
@@ -4621,22 +4621,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 2.485,
-            "lambdaA": 0.682,
+            "lambdaH": 2.484,
+            "lambdaA": 0.683,
             "rho": 0.05,
-            "lambdaHRaw": 2.485,
-            "lambdaARaw": 0.682,
+            "lambdaHRaw": 2.484,
+            "lambdaARaw": 0.683,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7708,
-            "px": 0.1436,
-            "p2": 0.0856,
+            "p1": 0.7707,
+            "px": 0.1437,
+            "p2": 0.0857,
             "pOver25": 0.6115,
             "pUnder25": 0.3885,
-            "pGG": 0.4495,
-            "pNG": 0.5505,
+            "pGG": 0.4497,
+            "pNG": 0.5503,
             "topExact": [
               [
                 "2-0",
@@ -4648,7 +4648,7 @@
               ],
               [
                 "3-0",
-                0.1082
+                0.1081
               ]
             ],
             "totalGoalsDist": {
@@ -4705,9 +4705,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.6145,
+            "p1": 0.6144,
             "px": 0.1983,
-            "p2": 0.1872,
+            "p2": 0.1873,
             "pOver25": 0.5937,
             "pUnder25": 0.4063,
             "pGG": 0.5545,
@@ -4772,17 +4772,17 @@
           "dataQuality": "full",
           "prediction": {
             "lambdaH": 1.28,
-            "lambdaA": 1.713,
+            "lambdaA": 1.712,
             "rho": 0.05,
             "lambdaHRaw": 1.28,
-            "lambdaARaw": 1.713,
+            "lambdaARaw": 1.712,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2923,
-            "px": 0.2263,
-            "p2": 0.4814,
+            "p1": 0.2926,
+            "px": 0.2264,
+            "p2": 0.4811,
             "pOver25": 0.575,
             "pUnder25": 0.425,
             "pGG": 0.5862,
@@ -4803,7 +4803,7 @@
             ],
             "totalGoalsDist": {
               "0": 0.0447,
-              "1": 0.1612,
+              "1": 0.1611,
               "2": 0.2192,
               "3": 0.2241,
               "4": 0.1677,
@@ -4855,9 +4855,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.41,
-            "px": 0.2336,
-            "p2": 0.3564,
+            "p1": 0.4102,
+            "px": 0.2335,
+            "p2": 0.3563,
             "pOver25": 0.5654,
             "pUnder25": 0.4346,
             "pGG": 0.5882,
@@ -4930,13 +4930,13 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.7057,
+            "p1": 0.7055,
             "px": 0.1686,
-            "p2": 0.1257,
+            "p2": 0.1258,
             "pOver25": 0.6102,
             "pUnder25": 0.3898,
-            "pGG": 0.5103,
-            "pNG": 0.4897,
+            "pGG": 0.5104,
+            "pNG": 0.4896,
             "topExact": [
               [
                 "2-0",
@@ -4952,8 +4952,8 @@
               ]
             ],
             "totalGoalsDist": {
-              "0": 0.0384,
-              "1": 0.1429,
+              "0": 0.0385,
+              "1": 0.143,
               "2": 0.2084,
               "3": 0.2237,
               "4": 0.1766,
@@ -4996,26 +4996,26 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.303,
-            "lambdaA": 1.887,
+            "lambdaH": 1.304,
+            "lambdaA": 1.886,
             "rho": 0.05,
-            "lambdaHRaw": 1.303,
-            "lambdaARaw": 1.887,
+            "lambdaHRaw": 1.304,
+            "lambdaARaw": 1.886,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2695,
-            "px": 0.2145,
-            "p2": 0.516,
-            "pOver25": 0.6177,
-            "pUnder25": 0.3823,
-            "pGG": 0.6127,
-            "pNG": 0.3873,
+            "p1": 0.2699,
+            "px": 0.2146,
+            "p2": 0.5155,
+            "pOver25": 0.6176,
+            "pUnder25": 0.3824,
+            "pGG": 0.6128,
+            "pNG": 0.3872,
             "topExact": [
               [
                 "1-1",
-                0.0962
+                0.0963
               ],
               [
                 "1-2",
@@ -5071,22 +5071,22 @@
           "odds": null,
           "dataQuality": "full",
           "prediction": {
-            "lambdaH": 1.363,
-            "lambdaA": 1.788,
+            "lambdaH": 1.364,
+            "lambdaA": 1.787,
             "rho": 0.05,
-            "lambdaHRaw": 1.363,
-            "lambdaARaw": 1.788,
+            "lambdaHRaw": 1.364,
+            "lambdaARaw": 1.787,
             "modelVersion": "4.0",
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.2992,
-            "px": 0.2205,
-            "p2": 0.4802,
+            "p1": 0.2996,
+            "px": 0.2206,
+            "p2": 0.4798,
             "pOver25": 0.6095,
             "pUnder25": 0.3905,
-            "pGG": 0.6143,
-            "pNG": 0.3857,
+            "pGG": 0.6144,
+            "pNG": 0.3856,
             "topExact": [
               [
                 "1-1",
@@ -5104,7 +5104,7 @@
             "totalGoalsDist": {
               "0": 0.0376,
               "1": 0.1454,
-              "2": 0.2074,
+              "2": 0.2075,
               "3": 0.2234,
               "4": 0.1759,
               "5": 0.1109,
@@ -5155,9 +5155,9 @@
             "leagueAvg": 1.501,
             "lambdaSource": "stima",
             "marketWeight": 0.6,
-            "p1": 0.3926,
+            "p1": 0.3928,
             "px": 0.2312,
-            "p2": 0.3762,
+            "p2": 0.376,
             "pOver25": 0.5798,
             "pUnder25": 0.4202,
             "pGG": 0.6002,
@@ -5235,8 +5235,8 @@
             "p2": 0.2698,
             "pOver25": 0.6025,
             "pUnder25": 0.3975,
-            "pGG": 0.6012,
-            "pNG": 0.3988,
+            "pGG": 0.6011,
+            "pNG": 0.3989,
             "topExact": [
               [
                 "1-1",
@@ -5259,7 +5259,7 @@
               "4": 0.1744,
               "5": 0.1088,
               "6": 0.0565,
-              "7+": 0.0392
+              "7+": 0.0391
             },
             "value": null
           }
